@@ -1,0 +1,39 @@
+{
+  "paquete": "16bc-plataforma",
+  "modulos": [
+    "nucleo",
+    "contenido"
+  ],
+  "migraciones": {
+    "nucleo/0100_sesiones": {
+      "archivo": "0100_plataforma-nucleo-sesiones.sql",
+      "sha256": "5e278e9c2ff0ab5f79b25f5e50a44f6094d7d1a02a5933fec46583a2cd002362",
+      "copiada": "2026-12-16",
+      "version": "0.5.3"
+    },
+    "nucleo/0101_auditoria": {
+      "archivo": "0101_plataforma-nucleo-auditoria.sql",
+      "sha256": "e63216d35f8bba78e0e7cead875e5e17d84d4ab7278247d03d504e164599c373",
+      "copiada": "2026-12-16",
+      "version": "0.5.3"
+    },
+    "nucleo/0102_ajustes": {
+      "archivo": "0102_plataforma-nucleo-ajustes.sql",
+      "sha256": "060dccca0cecd1afe35479696c67ba423f4a0290657674c65dd9e2f1c924f38a",
+      "copiada": "2026-12-16",
+      "version": "0.5.3"
+    },
+    "nucleo/0103_medios": {
+      "archivo": "0103_plataforma-nucleo-medios.sql",
+      "sha256": "aba158813f056eebfaa41a03b920ff0bc47186c51141a8be3da9ec8e1697b10f",
+      "copiada": "2026-12-16",
+      "version": "0.5.3"
+    },
+    "contenido/0400_contenido": {
+      "archivo": "0400_plataforma-contenido-contenido.sql",
+      "sha256": "05a7dc6540689ab8da169511a95c1c6332752adb313573778e8d2019a8ac2267",
+      "copiada": "2026-12-16",
+      "version": "0.5.3"
+    }
+  }
+}

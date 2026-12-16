@@ -1,17 +1,31 @@
+---
+/* Generado por html-a-vitrina (planes/plataforma-16bc/herramientas) a partir de la
+   página estática. Los textos salen del módulo de contenido de Vitrina:
+   src/contenido/paginas/eventos.ts y la semilla. */
+import { contenido, saltos } from '16bc-plataforma/contenido';
+import { enLinea } from '../../datos/contenido';
+
+export const prerender = false;
+
+const [seo, cabecera, invitacion, pie] = (await Promise.all(
+  [["eventos","seo"],["eventos","cabecera"],["eventos","invitacion"],["sitio","pie"]].map(([p, b]) => contenido(Astro, p as never, b as never)),
+)) as any[];
+void saltos; void enLinea;
+---
 <!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Escritos · Ivonne Harvey</title>
+<title>{seo.titulo}</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Lo que escribe Ivonne Harvey sobre educación, tecnología, investigación y comunidad.">
+<meta name="description" content={seo.descripcion}>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ivonne Harvey">
 <meta property="og:locale" content="es_PE">
-<meta property="og:url" content="https://16ballcreations.github.io/ivonne-harvey/escritos/">
-<meta property="og:title" content="Escritos · Ivonne Harvey">
-<meta property="og:description" content="Lo que escribe Ivonne Harvey sobre educación, tecnología, investigación y comunidad.">
+<meta property="og:url" content="https://16ballcreations.github.io/ivonne-harvey/eventos/">
+<meta property="og:title" content={seo.titulo}>
+<meta property="og:description" content={seo.descripcion}>
 <meta property="og:image" content="https://16ballcreations.github.io/ivonne-harvey/assets/img/compartir.jpg?v=1">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,50 +46,49 @@
 <header class="barra solida fija" id="barra">
   <a class="firma" href="../" aria-label="Ivonne Harvey, inicio"><span class="mono">IH</span>Ivonne Harvey</a>
   <nav aria-label="Principal">
-    <a href="../#quien">Quién soy</a><a href="../#temas">Temas</a><a href="../#hago">Lo que hago</a><a href="../escritos/" aria-current="page">Escritos</a><a href="../eventos/">Eventos</a>
+    <a href="../#quien">Quién soy</a><a href="../#temas">Temas</a><a href="../#hago">Lo que hago</a><a href="../escritos/">Escritos</a><a href="../eventos/" aria-current="page">Eventos</a>
     <a class="btn btn-salmon" href="#conversemos">Conversemos <svg><use href="#diag"/></svg></a>
   </nav>
 </header>
 
 <main>
-<section class="cabecera">
+<section class="cabecera" {...cabecera.$()}>
   <div class="envolver">
-    <p class="miga"><a href="../">Inicio</a> / Escritos</p>
-    <h1 class="serif titular">Educar <span class="tenue">con sentido</span></h1>
-    <p class="cuerpo">Reflexiones, análisis y aprendizajes del trabajo con docentes, investigadores y estudiantes. Escribo primero en LinkedIn; aquí reúno lo que quiero que se quede.</p>
+    <p class="miga"><a href="../">Inicio</a> / Eventos</p>
+    <h1 class="serif titular"><span {...cabecera.$('titulo')}>{cabecera.titulo}</span> <span class="tenue" {...cabecera.$('tituloTenue')}>{cabecera.tituloTenue}</span></h1>
+    <p class="cuerpo" {...cabecera.$('texto')}>{cabecera.texto}</p>
   </div>
 </section>
 
 <section class="bloque" style="padding-top:24px">
   <div class="envolver">
-    <div class="filtros" data-filtros="lista-escritos" aria-label="Filtrar por tema"></div>
-    <div class="tres" id="lista-escritos" data-lista="escritos" data-fuente="../assets/data/escritos.json">
-      <p class="sin-js">Cargando escritos…</p>
+    <div class="eventos-lista" data-lista="eventos" data-formato="completo" data-fuente="../assets/data/eventos.json">
+      <p class="sin-js">Cargando eventos…</p>
     </div>
-    <div class="cabeza" style="margin:88px 0 0">
+    <div class="cabeza" style="margin:88px 0 0" {...invitacion.$()}>
       <div>
-        <h2 class="serif h3">El newsletter vive en LinkedIn</h2>
-        <p class="cuerpo" style="margin-top:12px">Suscríbete a «Educar con sentido» para recibir cada número.</p>
+        <h2 class="serif h3" {...invitacion.$('titulo')}>{invitacion.titulo}</h2>
+        <p class="cuerpo" style="margin-top:12px" {...invitacion.$('texto')}>{invitacion.texto}</p>
       </div>
-      <a class="btn btn-salmon" href="https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/" target="_blank" rel="noopener">Suscribirme <svg><use href="#diag"/></svg></a>
+      <a class="btn btn-salmon" href="https://www.linkedin.com/in/ivonneharvey/" target="_blank" rel="noopener">Invitarme <svg><use href="#diag"/></svg></a>
     </div>
   </div>
 </section>
 </main>
 
 <!-- cierre -->
-<footer class="pie oscuro" id="conversemos">
+<footer class="pie oscuro" id="conversemos" {...pie.$()}>
   <div class="envolver cierre">
-    <h2 class="serif h3">Pensemos juntos la educación</h2>
+    <h2 class="serif h3" {...pie.$('titulo')}>{pie.titulo}</h2>
     <a class="btn btn-papel" href="https://www.linkedin.com/in/ivonneharvey/" target="_blank" rel="noopener">Escríbeme en LinkedIn <svg><use href="#diag"/></svg></a>
   </div>
   <div class="envolver pie-in">
     <div class="pie-col"><p class="pie-tit">Menú</p><a href="../#quien">Quién soy</a><a href="../#temas">Temas</a><a href="../#hago">Lo que hago</a><a href="../escritos/">Escritos</a><a href="../eventos/">Eventos</a><a href="../enlaces/">Enlaces</a></div>
     <div class="pie-col"><p class="pie-tit">En otros espacios</p><a href="https://www.linkedin.com/in/ivonneharvey/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/ivonneharvey/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@ivonneharvey" target="_blank" rel="noopener">TikTok</a><a href="https://16ballcreations.github.io/sair-consultores/" target="_blank" rel="noopener">SAIR Consultores</a></div>
     <div class="pie-sus">
-      <p class="pie-tit claro">Suscríbete a Educar con sentido</p>
+      <p class="pie-tit claro" {...pie.$('suscribete')}>{pie.suscribete}</p>
       <a class="sus-campo" href="https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/" target="_blank" rel="noopener"><span>El newsletter vive en LinkedIn</span><svg><use href="#der"/></svg></a>
-      <p class="pie-nota">Un espacio para pensar, cuestionar y dialogar.</p>
+      <p class="pie-nota" {...pie.$('suscribeteNota')}>{pie.suscribeteNota}</p>
     </div>
   </div>
   <div class="envolver pie-base">
@@ -83,7 +96,7 @@
     <p class="pie-nota">© 2026 · Propuesta · <a href="../marca/">Manual de marca</a> · Sitio por 16 Ball Creations</p>
   </div>
 </footer>
-<script src="../assets/js/sitio.js?v=1.0"></script>
-<script src="../assets/js/contenido.js?v=1.0"></script>
+<script src="../assets/js/sitio.js?v=1.0" is:inline></script>
+<script src="../assets/js/contenido.js?v=1.0" is:inline></script>
 </body>
 </html>

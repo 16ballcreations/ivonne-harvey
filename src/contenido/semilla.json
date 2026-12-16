@@ -1,0 +1,348 @@
+{
+  "enlaces": {
+    "perfil": {
+      "foto": {
+        "ruta": "/assets/img/ivonne-avatar.jpg",
+        "alt": "Ivonne Harvey"
+      },
+      "nombre": "Ivonne Harvey",
+      "bio": "Doctora en Educación · Docente de posgrado\nCo-conduce EDUCULTEC · Fundadora de SAIR Consultores",
+      "lema": "Educar con sentido,",
+      "lemaAcento": "pensar en comunidad"
+    },
+    "mios": {
+      "titulo": "Mis espacios",
+      "enlace1": {
+        "tipo": "url",
+        "valor": "https://www.linkedin.com/in/ivonneharvey/"
+      },
+      "enlace1Nombre": "LinkedIn",
+      "enlace1Detalle": "Donde más escribo · ivonneharvey",
+      "enlace2": {
+        "tipo": "url",
+        "valor": "https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/"
+      },
+      "enlace2Nombre": "Newsletter «Educar con sentido»",
+      "enlace2Detalle": "Suscríbete en LinkedIn",
+      "enlace3Nombre": "Escritos",
+      "enlace3Detalle": "Lo que he publicado, reunido en mi sitio",
+      "enlace4Nombre": "Eventos",
+      "enlace4Detalle": "Charlas, congresos y lo que aprendí",
+      "enlace5": {
+        "tipo": "url",
+        "valor": "https://www.instagram.com/ivonneharvey/"
+      },
+      "enlace5Nombre": "Instagram",
+      "enlace5Detalle": "@ivonneharvey",
+      "enlace6": {
+        "tipo": "url",
+        "valor": "https://www.tiktok.com/@ivonneharvey"
+      },
+      "enlace6Nombre": "TikTok",
+      "enlace6Detalle": "@ivonneharvey",
+      "enlace7": {
+        "tipo": "url",
+        "valor": "https://www.facebook.com/ivonne.harvey"
+      },
+      "enlace7Nombre": "Facebook",
+      "enlace7Detalle": "Ivonne Harvey"
+    },
+    "sair": {
+      "titulo": "También en SAIR Consultores",
+      "enlace1": {
+        "tipo": "url",
+        "valor": "https://www.youtube.com/@sairconsultores"
+      },
+      "enlace1Nombre": "EDUCULTEC en YouTube",
+      "enlace1Detalle": "El podcast · @sairconsultores",
+      "enlace2": {
+        "tipo": "url",
+        "valor": "https://16ballcreations.github.io/sair-consultores/"
+      },
+      "enlace2Nombre": "Sitio de SAIR Consultores",
+      "enlace2Detalle": "Formación, consultoría e investigación",
+      "enlace3": {
+        "tipo": "url",
+        "valor": "https://www.linkedin.com/company/sair-consultores/"
+      },
+      "enlace3Nombre": "SAIR en LinkedIn",
+      "enlace3Detalle": "Página de empresa",
+      "enlace4": {
+        "tipo": "url",
+        "valor": "https://www.instagram.com/sairconsultores_eirl/"
+      },
+      "enlace4Nombre": "SAIR en Instagram",
+      "enlace4Detalle": "@sairconsultores_eirl",
+      "enlace5": {
+        "tipo": "url",
+        "valor": "https://www.facebook.com/sairconsultores"
+      },
+      "enlace5Nombre": "SAIR en Facebook",
+      "enlace5Detalle": "@sairconsultores"
+    },
+    "seo": {
+      "titulo": "Enlaces · Ivonne Harvey",
+      "descripcion": "Todos los espacios de Ivonne Harvey en un solo lugar: LinkedIn, newsletter, redes y SAIR Consultores."
+    }
+  },
+  "escritos": {
+    "cabecera": {
+      "titulo": "Educar",
+      "tituloTenue": "con sentido",
+      "texto": "Reflexiones, análisis y aprendizajes del trabajo con docentes, investigadores y estudiantes. Escribo primero en LinkedIn; aquí reúno lo que quiero que se quede."
+    },
+    "newsletter": {
+      "titulo": "El newsletter vive en LinkedIn",
+      "texto": "Suscríbete a «Educar con sentido» para recibir cada número."
+    },
+    "seo": {
+      "titulo": "Escritos · Ivonne Harvey",
+      "descripcion": "Lo que escribe Ivonne Harvey sobre educación, tecnología, investigación y comunidad."
+    },
+    "lista": {
+      "items": [
+        {
+          "id": "es_0001",
+          "titulo": "Innovar no es sumar contenidos",
+          "fecha": "2026-10-21",
+          "tipo": "Publicación",
+          "tema": "Tecnología",
+          "sello": "Moot",
+          "resumen": "Lo que dejó mi charla sobre microlearning en el Moot Perú 2026: diseñar recursos más breves y significativos, con el estudiante en el centro.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518719665045536768/"
+          }
+        },
+        {
+          "id": "es_0002",
+          "titulo": "¿La IA en nuestras universidades va más rápido que su regulación?",
+          "fecha": "2026-10-16",
+          "tipo": "Publicación",
+          "tema": "Tecnología",
+          "sello": "IA",
+          "resumen": "Lo que deja el estudio de UNESCO IESALC sobre 200 instituciones de 19 países: mucha adopción, poca estrategia y estudiantes sin formación.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/in/ivonneharvey/recent-activity/all/"
+          }
+        },
+        {
+          "id": "es_0003",
+          "titulo": "La fuerza del voluntariado",
+          "fecha": "2026-09-24",
+          "tipo": "Publicación",
+          "tema": "Comunidad",
+          "sello": "TEDx",
+          "resumen": "Después de liderar a los voluntarios de TEDxChancay: por qué el voluntariado es un acto de servicio que transforma también a quien lo lidera.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508846674413494272/"
+          }
+        },
+        {
+          "id": "es_0004",
+          "titulo": "Conocer no es solo medir",
+          "fecha": "2026-09",
+          "tipo": "Publicación",
+          "tema": "Investigación",
+          "sello": "BEIC",
+          "resumen": "Al cerrar el curso de Bases Epistemológicas de la Investigación Cualitativa: interpretar significados y escuchar experiencias también es construir conocimiento.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/in/ivonneharvey/recent-activity/all/"
+          }
+        },
+        {
+          "id": "es_0005",
+          "titulo": "Educación, derechos humanos y migración para pensar en comunidad",
+          "fecha": "2026-01-27",
+          "tipo": "Newsletter",
+          "tema": "Comunidad",
+          "sello": "Nº 1",
+          "resumen": "Por qué abro este espacio: escribir desde el cruce entre educación, tecnología, derechos humanos y la experiencia de migrar.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/"
+          }
+        }
+      ]
+    }
+  },
+  "eventos": {
+    "cabecera": {
+      "titulo": "Donde estuve",
+      "tituloTenue": "y lo que aprendí",
+      "texto": "Cada congreso, charla o voluntariado me deja preguntas nuevas. Aquí cuento qué pasó y qué me llevo para seguir pensando la educación."
+    },
+    "invitacion": {
+      "titulo": "¿Quieres que participe en tu evento?",
+      "texto": "Conferencias, paneles, talleres y conversaciones sobre educación, tecnología e investigación."
+    },
+    "seo": {
+      "titulo": "Eventos · Ivonne Harvey",
+      "descripcion": "Eventos, charlas y encuentros de Ivonne Harvey: reseñas y lo aprendido."
+    },
+    "lista": {
+      "items": [
+        {
+          "id": "ev_0001",
+          "nombre": "Global Business Experience 2026",
+          "fecha": "2026-11-07",
+          "lugar": "Universidad Continental, campus Los Olivos (Lima)",
+          "organiza": "Universidad Continental y Cámara de Comercio de Chancay",
+          "modalidad": "Presencial",
+          "rol": "Ponente",
+          "charla": "Gestión de crisis en grandes marcas, desde un enfoque comunicacional",
+          "resena": "",
+          "aprendizajes": "",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/in/ivonneharvey/recent-activity/all/"
+          }
+        },
+        {
+          "id": "ev_0002",
+          "nombre": "Global Series · #TheConversation",
+          "fecha": "2026-10-28",
+          "lugar": "Instagram Live",
+          "organiza": "Globaltech Florida University",
+          "modalidad": "En línea",
+          "rol": "Invitada",
+          "charla": "¿Todo lo que podemos hacer, debemos hacerlo?",
+          "resena": "Una conversación sobre ética, nuestras decisiones y la responsabilidad frente a lo que la tecnología nos permite hacer, con la inteligencia artificial como telón de fondo.",
+          "aprendizajes": "",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/feed/update/urn:li:share:7520859135966384128/"
+          }
+        },
+        {
+          "id": "ev_0003",
+          "nombre": "Moodle Moot Perú 2026",
+          "fecha": "2026-10",
+          "lugar": "Perú",
+          "organiza": "Industria Elearning",
+          "modalidad": "",
+          "rol": "Ponente",
+          "charla": "¿Videos largos, menos aprendizaje? El valor del microlearning",
+          "resena": "Un espacio de encuentro para repensar cómo diseñamos los recursos educativos digitales. Compartí experiencias sobre microlearning con docentes y equipos de educación en línea.",
+          "aprendizajes": "Innovar no es sumar más contenidos ni más tecnologías: es diseñar experiencias más significativas y flexibles.\nEl estudiante y su manera de aprender van en el centro del diseño.\nLa educación digital necesita sentido pedagógico, no solo herramientas.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518719665045536768/"
+          }
+        },
+        {
+          "id": "ev_0004",
+          "nombre": "TEDxChancay",
+          "fecha": "2026-09",
+          "lugar": "Chancay, Perú",
+          "organiza": "TEDxChancay",
+          "modalidad": "Presencial",
+          "rol": "Líder del equipo de voluntarios",
+          "charla": "",
+          "resena": "Lideré el equipo de voluntarias y voluntarios que hizo posible el evento, por invitación de Jorge Marcos Martínez Campoblanco.",
+          "aprendizajes": "El voluntariado es un acto de servicio: personas que apuestan por hacer bien las cosas.\nLiderar a un equipo de voluntarios también transforma a quien lo lidera.\nLo que se construye en comunidad resuena más allá del evento.",
+          "enlace": {
+            "tipo": "url",
+            "valor": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508846674413494272/"
+          }
+        }
+      ]
+    }
+  },
+  "inicio": {
+    "portada": {
+      "foto": {
+        "ruta": "/assets/img/ivonne-oficina.jpg",
+        "alt": "Ivonne Harvey sonriente, con blusa gris y collar artesanal, en su oficina"
+      },
+      "entrada": "Soy educadora, investigadora y migrante venezolana en Perú. Escribo y converso sobre educación, tecnología, investigación y derechos humanos, para pensarlos en comunidad.",
+      "titulo": "Educar con sentido",
+      "tituloAcento": "Pensar en comunidad"
+    },
+    "quien": {
+      "rotulo": "Quién soy",
+      "foto": {
+        "ruta": "/assets/img/ivonne-retrato.jpg",
+        "alt": "Retrato de Ivonne Harvey, sonriente, con chaqueta blanca y los brazos cruzados"
+      },
+      "frase": "Conecto conocimiento, innovación y personas para transformar realidades. Si volviera a nacer, sería docente otra vez:",
+      "fraseTenue": "la educación es lo que me trajo hasta aquí.",
+      "texto": "Me formé en Venezuela como educadora en tecnología educativa y me doctoré en Didáctica y Organización de Instituciones Educativas en la Universidad de Sevilla. Migrar me obligó a reinventar mi vida académica y profesional lejos de casa. Hoy enseño en posgrado, investigo, co-conduzco el podcast EDUCULTEC y dirijo, junto a Saúl Lugo, SAIR Consultores.",
+      "cita": "«No busco que me reconozcan solamente por lo que sé o por lo que he logrado, sino también por lo que puedo aportar.»"
+    },
+    "temas": {
+      "rotulo": "Temas",
+      "titulo": "Sobre qué escribo",
+      "tituloTenue": "y por qué importa",
+      "texto": "Educar hoy no es neutral. Detrás de cada aula virtual, cada investigación y cada herramienta de IA hay decisiones que incluyen a unas personas y dejan fuera a otras.",
+      "tema1Titulo": "Tecnología con criterio pedagógico",
+      "tema1Texto": "La IA en las universidades, el microlearning y la ética de lo que podemos hacer, pero quizá no debemos.",
+      "tema2Titulo": "Investigar con sentido",
+      "tema2Texto": "Epistemología, investigación cualitativa y las decisiones que tomamos cuando construimos conocimiento.",
+      "tema3Titulo": "Migración, derechos y comunidad",
+      "tema3Texto": "La educación como derecho, la experiencia de migrar y el voluntariado como acto de servicio."
+    },
+    "hago": {
+      "rotulo": "Lo que hago",
+      "titulo": "De la clase a la conversación",
+      "texto": "Los títulos tienen sentido cuando se ponen al servicio de los demás. Por eso mi trabajo se mueve entre el aula, el escenario, el micrófono y el voluntariado.",
+      "paso1Titulo": "Docencia en posgrado",
+      "paso1Texto": "Enseño investigación en escuelas de posgrado; este año cerré el curso de Bases Epistemológicas de la Investigación Cualitativa en la Universidad Continental.",
+      "paso2Titulo": "Conferencias y charlas",
+      "paso2Texto": "Moodle Moot Perú 2026 (microlearning), Global Series de Globaltech Florida University (ética de la IA), Global Business Experience 2026 en la Universidad Continental y TEDxSurco.",
+      "paso3Titulo": "EDUCULTEC",
+      "paso3Texto": "Co-conduzco con la Dra. Ruth Díaz Bello el podcast de SAIR Consultores. La temporada 8 conversa con investigadores sobre el rol de la epistemología, cada jueves en vivo.",
+      "paso4Titulo": "Voluntariado",
+      "paso4Texto": "Lideré el equipo de voluntarios de TEDxChancay. El voluntariado es, para mí, una forma de servir y de seguir aprendiendo.",
+      "panel1Cita": "«Conocer no es solo medir: también es interpretar significados y escuchar experiencias.»",
+      "panel1Dato": "Posgrado",
+      "panel1Detalle": "Bases Epistemológicas de la Investigación Cualitativa · Universidad Continental",
+      "panel2Cita": "«Innovar no es sumar contenidos: es diseñar experiencias con sentido.»",
+      "panel2Dato": "4",
+      "panel2Detalle": "espacios en 2026 para conversar de microlearning, ética de la IA y comunicación",
+      "panel3Dato": "8",
+      "panel3Detalle": "temporadas de conversaciones con investigadores, cada jueves en vivo",
+      "panel4Cita": "«El voluntariado es un acto de amor al servicio.»",
+      "panel4Dato": "TEDx",
+      "panel4Detalle": "Chancay · lideré el equipo de voluntarias y voluntarios"
+    },
+    "podcast": {
+      "rotulo": "EDUCULTEC · el podcast de SAIR Consultores",
+      "cita": "Investigar no es solo aplicar métodos: es decidir cómo conocemos, desde dónde miramos y qué aportamos a la comprensión de nuestra sociedad.",
+      "temporada": "Temporada 8 · Investigar con sentido: el rol de la epistemología",
+      "conducen": "Conducen la Dra. Ruth Díaz Bello y la Dra. Ivonne Harvey",
+      "cifra1": "8",
+      "cifra1Texto": "temporadas",
+      "cifra2": "70+",
+      "cifra2Texto": "episodios desde 2024",
+      "cifra3": "Jueves",
+      "cifra3Texto": "en vivo, YouTube y LinkedIn"
+    },
+    "escritos": {
+      "rotulo": "Escritos",
+      "titulo": "Educar",
+      "tituloTenue": "con sentido",
+      "texto": "Reflexiones, análisis y aprendizajes del trabajo con docentes, investigadores y estudiantes."
+    },
+    "eventos": {
+      "rotulo": "Eventos",
+      "titulo": "Donde estuve",
+      "tituloTenue": "y lo que aprendí",
+      "texto": "Congresos, charlas y encuentros: una reseña de cada uno y lo que me llevo para seguir pensando la educación."
+    },
+    "seo": {
+      "titulo": "Ivonne Harvey · Educar con sentido",
+      "descripcion": "Ivonne Harvey, educadora e investigadora venezolana en Perú. Escribe y conversa sobre educación, tecnología, investigación y derechos humanos."
+    }
+  },
+  "sitio": {
+    "pie": {
+      "titulo": "Pensemos juntos la educación",
+      "suscribete": "Suscríbete a Educar con sentido",
+      "suscribeteNota": "Un espacio para pensar, cuestionar y dialogar."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "perfil": {
+    "foto": {
+      "ruta": "/assets/img/ivonne-avatar.jpg",
+      "alt": "Ivonne Harvey"
+    },
+    "nombre": "Ivonne Harvey",
+    "bio": "Doctora en Educación · Docente de posgrado\nCo-conduce EDUCULTEC · Fundadora de SAIR Consultores",
+    "lema": "Educar con sentido,",
+    "lemaAcento": "pensar en comunidad"
+  },
+  "mios": {
+    "titulo": "Mis espacios",
+    "enlace1": {
+      "tipo": "url",
+      "valor": "https://www.linkedin.com/in/ivonneharvey/"
+    },
+    "enlace1Nombre": "LinkedIn",
+    "enlace1Detalle": "Donde más escribo · ivonneharvey",
+    "enlace2": {
+      "tipo": "url",
+      "valor": "https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/"
+    },
+    "enlace2Nombre": "Newsletter «Educar con sentido»",
+    "enlace2Detalle": "Suscríbete en LinkedIn",
+    "enlace3Nombre": "Escritos",
+    "enlace3Detalle": "Lo que he publicado, reunido en mi sitio",
+    "enlace4Nombre": "Eventos",
+    "enlace4Detalle": "Charlas, congresos y lo que aprendí",
+    "enlace5": {
+      "tipo": "url",
+      "valor": "https://www.instagram.com/ivonneharvey/"
+    },
+    "enlace5Nombre": "Instagram",
+    "enlace5Detalle": "@ivonneharvey",
+    "enlace6": {
+      "tipo": "url",
+      "valor": "https://www.tiktok.com/@ivonneharvey"
+    },
+    "enlace6Nombre": "TikTok",
+    "enlace6Detalle": "@ivonneharvey",
+    "enlace7": {
+      "tipo": "url",
+      "valor": "https://www.facebook.com/ivonne.harvey"
+    },
+    "enlace7Nombre": "Facebook",
+    "enlace7Detalle": "Ivonne Harvey"
+  },
+  "sair": {
+    "titulo": "También en SAIR Consultores",
+    "enlace1": {
+      "tipo": "url",
+      "valor": "https://www.youtube.com/@sairconsultores"
+    },
+    "enlace1Nombre": "EDUCULTEC en YouTube",
+    "enlace1Detalle": "El podcast · @sairconsultores",
+    "enlace2": {
+      "tipo": "url",
+      "valor": "https://16ballcreations.github.io/sair-consultores/"
+    },
+    "enlace2Nombre": "Sitio de SAIR Consultores",
+    "enlace2Detalle": "Formación, consultoría e investigación",
+    "enlace3": {
+      "tipo": "url",
+      "valor": "https://www.linkedin.com/company/sair-consultores/"
+    },
+    "enlace3Nombre": "SAIR en LinkedIn",
+    "enlace3Detalle": "Página de empresa",
+    "enlace4": {
+      "tipo": "url",
+      "valor": "https://www.instagram.com/sairconsultores_eirl/"
+    },
+    "enlace4Nombre": "SAIR en Instagram",
+    "enlace4Detalle": "@sairconsultores_eirl",
+    "enlace5": {
+      "tipo": "url",
+      "valor": "https://www.facebook.com/sairconsultores"
+    },
+    "enlace5Nombre": "SAIR en Facebook",
+    "enlace5Detalle": "@sairconsultores"
+  },
+  "seo": {
+    "titulo": "Enlaces · Ivonne Harvey",
+    "descripcion": "Todos los espacios de Ivonne Harvey en un solo lugar: LinkedIn, newsletter, redes y SAIR Consultores."
+  }
+}

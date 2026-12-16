@@ -1,0 +1,16 @@
+{
+  "pie": {
+    "titulo": {
+      "valor": "Pensemos juntos la educación",
+      "def": "texto({ etiqueta: \"Titulo\", max: 40 })"
+    },
+    "suscribete": {
+      "valor": "Suscríbete a Educar con sentido",
+      "def": "texto({ etiqueta: \"Suscribete\", max: 44 })"
+    },
+    "suscribeteNota": {
+      "valor": "Un espacio para pensar, cuestionar y dialogar.",
+      "def": "texto({ etiqueta: \"Suscribete nota\", max: 65 })"
+    }
+  }
+}

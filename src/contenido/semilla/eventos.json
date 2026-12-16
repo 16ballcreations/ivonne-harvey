@@ -1,0 +1,15 @@
+{
+  "cabecera": {
+    "titulo": "Donde estuve",
+    "tituloTenue": "y lo que aprendí",
+    "texto": "Cada congreso, charla o voluntariado me deja preguntas nuevas. Aquí cuento qué pasó y qué me llevo para seguir pensando la educación."
+  },
+  "invitacion": {
+    "titulo": "¿Quieres que participe en tu evento?",
+    "texto": "Conferencias, paneles, talleres y conversaciones sobre educación, tecnología e investigación."
+  },
+  "seo": {
+    "titulo": "Eventos · Ivonne Harvey",
+    "descripcion": "Eventos, charlas y encuentros de Ivonne Harvey: reseñas y lo aprendido."
+  }
+}

@@ -1,0 +1,58 @@
+/* Página «Enlaces» (/enlaces/). Generado por html-a-vitrina; se puede ajustar a mano. */
+import { bloque, texto, textoRico, imagen, enlace, seo } from '16bc-plataforma/contenido/esquema';
+
+export default {
+  etiqueta: "Enlaces",
+  ruta: "/enlaces/",
+  bloques: {
+    seo: seo(),
+    perfil: bloque("Perfil", {
+      foto: imagen({ etiqueta: "Foto", proporcion: '1:1' }),
+      nombre: texto({ etiqueta: "Nombre", max: 23 }),
+      bio: texto({ etiqueta: "Presentación", max: 133, lineas: 2 }),
+      lema: texto({ etiqueta: "Lema", max: 29 }),
+      lemaAcento: texto({ etiqueta: "Lema, final (en color)", max: 29 }),
+    }),
+    mios: bloque("Mis espacios", {
+      titulo: texto({ etiqueta: "Título del grupo", max: 22 }),
+      enlace1: enlace({ etiqueta: "Enlace 1: dirección", tipo: 'url' }),
+      enlace1Nombre: texto({ etiqueta: "Enlace 1: nombre", max: 18 }),
+      enlace1Detalle: texto({ etiqueta: "Enlace 1: detalle", max: 45 }),
+      enlace2: enlace({ etiqueta: "Enlace 2: dirección", tipo: 'url' }),
+      enlace2Nombre: texto({ etiqueta: "Enlace 2: nombre", max: 44 }),
+      enlace2Detalle: texto({ etiqueta: "Enlace 2: detalle", max: 32 }),
+      enlace3Nombre: texto({ etiqueta: "Enlace 3: nombre", max: 18 }),
+      enlace3Detalle: texto({ etiqueta: "Enlace 3: detalle", max: 56 }),
+      enlace4Nombre: texto({ etiqueta: "Enlace 4: nombre", max: 17 }),
+      enlace4Detalle: texto({ etiqueta: "Enlace 4: detalle", max: 49 }),
+      enlace5: enlace({ etiqueta: "Enlace 5: dirección", tipo: 'url' }),
+      enlace5Nombre: texto({ etiqueta: "Enlace 5: nombre", max: 19 }),
+      enlace5Detalle: texto({ etiqueta: "Enlace 5: detalle", max: 23 }),
+      enlace6: enlace({ etiqueta: "Enlace 6: dirección", tipo: 'url' }),
+      enlace6Nombre: texto({ etiqueta: "Enlace 6: nombre", max: 16 }),
+      enlace6Detalle: texto({ etiqueta: "Enlace 6: detalle", max: 23 }),
+      enlace7: enlace({ etiqueta: "Enlace 7: dirección", tipo: 'url' }),
+      enlace7Nombre: texto({ etiqueta: "Enlace 7: nombre", max: 18 }),
+      enlace7Detalle: texto({ etiqueta: "Enlace 7: detalle", max: 23 }),
+    }),
+    sair: bloque("SAIR Consultores", {
+      titulo: texto({ etiqueta: "Título del grupo", max: 38 }),
+      enlace1: enlace({ etiqueta: "Enlace 1: dirección", tipo: 'url' }),
+      enlace1Nombre: texto({ etiqueta: "Enlace 1: nombre", max: 30 }),
+      enlace1Detalle: texto({ etiqueta: "Enlace 1: detalle", max: 41 }),
+      enlace2: enlace({ etiqueta: "Enlace 2: dirección", tipo: 'url' }),
+      enlace2Nombre: texto({ etiqueta: "Enlace 2: nombre", max: 35 }),
+      enlace2Detalle: texto({ etiqueta: "Enlace 2: detalle", max: 54 }),
+      enlace3: enlace({ etiqueta: "Enlace 3: dirección", tipo: 'url' }),
+      enlace3Nombre: texto({ etiqueta: "Enlace 3: nombre", max: 26 }),
+      enlace3Detalle: texto({ etiqueta: "Enlace 3: detalle", max: 27 }),
+      enlace4: enlace({ etiqueta: "Enlace 4: dirección", tipo: 'url' }),
+      enlace4Nombre: texto({ etiqueta: "Enlace 4: nombre", max: 27 }),
+      enlace4Detalle: texto({ etiqueta: "Enlace 4: detalle", max: 31 }),
+      enlace5: enlace({ etiqueta: "Enlace 5: dirección", tipo: 'url' }),
+      enlace5Nombre: texto({ etiqueta: "Enlace 5: nombre", max: 26 }),
+      enlace5Detalle: texto({ etiqueta: "Enlace 5: detalle", max: 26 }),
+    }),
+  },
+};
+void texto; void textoRico; void imagen; void enlace; void seo;

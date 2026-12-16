@@ -1,0 +1,82 @@
+---
+/* Generado por html-a-vitrina (planes/plataforma-16bc/herramientas) a partir de la
+   página estática. Los textos salen del módulo de contenido de Vitrina:
+   src/contenido/paginas/enlaces.ts y la semilla. */
+import { contenido, saltos } from '16bc-plataforma/contenido';
+import { enLinea } from '../../datos/contenido';
+
+export const prerender = false;
+
+const [seo, perfil, mios, sair] = (await Promise.all(
+  [["enlaces","seo"],["enlaces","perfil"],["enlaces","mios"],["enlaces","sair"]].map(([p, b]) => contenido(Astro, p as never, b as never)),
+)) as any[];
+void saltos; void enLinea;
+---
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{seo.titulo}</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content={seo.descripcion}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ivonne Harvey">
+<meta property="og:locale" content="es_PE">
+<meta property="og:url" content="https://16ballcreations.github.io/ivonne-harvey/enlaces/">
+<meta property="og:title" content={seo.titulo}>
+<meta property="og:description" content={seo.descripcion}>
+<meta property="og:image" content="https://16ballcreations.github.io/ivonne-harvey/assets/img/compartir.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ivonne Harvey, Doctora en Educación. Educar con sentido. Pensar en comunidad.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/css/marca.css?v=1.0">
+<link rel="stylesheet" href="enlaces.css?v=1.0">
+<link rel="icon" href="../assets/img/marca/sello.svg" type="image/svg+xml">
+</head>
+<body class="oscuro">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="diag" viewBox="0 0 12 12"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+</svg>
+<main class="tarjetero">
+  <header class="perfil" {...perfil.$()}>
+    <div class="avatar"><img src={perfil.foto.url} alt={perfil.foto.alt} width="400" height="400" {...perfil.$('foto')}></div>
+    <h1 class="serif" {...perfil.$('nombre')}>{perfil.nombre}</h1>
+    <p class="bio" {...perfil.$('bio')} set:html={saltos(perfil.bio)}></p>
+    <p class="lema serif"><span {...perfil.$('lema')}>{perfil.lema}</span> <span class="acento" {...perfil.$('lemaAcento')}>{perfil.lemaAcento}</span></p>
+  </header>
+
+  <section aria-labelledby="t-ivonne" {...mios.$()}>
+    <h2 class="grupo" id="t-ivonne" {...mios.$('titulo')}>{mios.titulo}</h2>
+    <ul class="enlaces">
+      <li><a class="enlace principal" href={mios.enlace1.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 10v6.5M7.5 7.2v.1M11 16.5V10m0 3.2c0-1.9 1.2-3.2 2.8-3.2s2.7 1.1 2.7 3v3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="en-txt"><b {...mios.$('enlace1Nombre')}>{mios.enlace1Nombre}</b><small {...mios.$('enlace1Detalle')}>{mios.enlace1Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={mios.enlace2.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h12v13H6a2 2 0 0 1-2-2zM16 9h4v7.5a2 2 0 0 1-2 2h-2M7 9h6M7 12.5h6M7 16h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="en-txt"><b {...mios.$('enlace2Nombre')}>{mios.enlace2Nombre}</b><small {...mios.$('enlace2Detalle')}>{mios.enlace2Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href="../escritos/"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span class="en-txt"><b {...mios.$('enlace3Nombre')}>{mios.enlace3Nombre}</b><small {...mios.$('enlace3Detalle')}>{mios.enlace3Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href="../eventos/"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="en-txt"><b {...mios.$('enlace4Nombre')}>{mios.enlace4Nombre}</b><small {...mios.$('enlace4Detalle')}>{mios.enlace4Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={mios.enlace5.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></span><span class="en-txt"><b {...mios.$('enlace5Nombre')}>{mios.enlace5Nombre}</b><small {...mios.$('enlace5Detalle')}>{mios.enlace5Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={mios.enlace6.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="en-txt"><b {...mios.$('enlace6Nombre')}>{mios.enlace6Nombre}</b><small {...mios.$('enlace6Detalle')}>{mios.enlace6Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={mios.enlace7.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13.2 21v-8.4M10.6 12.6h5.2M13.2 12.6V10c0-1.4.8-2.2 2.2-2.2h1.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="en-txt"><b {...mios.$('enlace7Nombre')}>{mios.enlace7Nombre}</b><small {...mios.$('enlace7Detalle')}>{mios.enlace7Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="t-sair" class="sair" {...sair.$()}>
+    <h2 class="grupo" id="t-sair"><img src="../assets/img/educultec-sair.jpg" alt="" width="28" height="28"><span {...sair.$('titulo')}>{sair.titulo}</span></h2>
+    <ul class="enlaces">
+      <li><a class="enlace" href={sair.enlace1.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.2 9.4v5.2l4.4-2.6z" fill="currentColor"/></svg></span><span class="en-txt"><b {...sair.$('enlace1Nombre')}>{sair.enlace1Nombre}</b><small {...sair.$('enlace1Detalle')}>{sair.enlace1Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={sair.enlace2.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.6 3.6 5.6 3.6 9s-1.1 6.4-3.6 9c-2.5-2.6-3.6-5.6-3.6-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="en-txt"><b {...sair.$('enlace2Nombre')}>{sair.enlace2Nombre}</b><small {...sair.$('enlace2Detalle')}>{sair.enlace2Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={sair.enlace3.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 10v6.5M7.5 7.2v.1M11 16.5V10m0 3.2c0-1.9 1.2-3.2 2.8-3.2s2.7 1.1 2.7 3v3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="en-txt"><b {...sair.$('enlace3Nombre')}>{sair.enlace3Nombre}</b><small {...sair.$('enlace3Detalle')}>{sair.enlace3Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={sair.enlace4.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></span><span class="en-txt"><b {...sair.$('enlace4Nombre')}>{sair.enlace4Nombre}</b><small {...sair.$('enlace4Detalle')}>{sair.enlace4Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+      <li><a class="enlace" href={sair.enlace5.href} target="_blank" rel="noopener"><span class="en-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13.2 21v-8.4M10.6 12.6h5.2M13.2 12.6V10c0-1.4.8-2.2 2.2-2.2h1.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="en-txt"><b {...sair.$('enlace5Nombre')}>{sair.enlace5Nombre}</b><small {...sair.$('enlace5Detalle')}>{sair.enlace5Detalle}</small></span><svg class="en-fl" aria-hidden="true"><use href="#diag"/></svg></a></li>
+    </ul>
+  </section>
+
+  <footer class="pie-enl">
+    <a class="volver" href="../">Ir a mi sitio</a>
+    <p>© 2026 · Propuesta v0.2 · 16 Ball Creations</p>
+  </footer>
+</main>
+</body>
+</html>

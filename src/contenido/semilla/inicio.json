@@ -1,0 +1,86 @@
+{
+  "portada": {
+    "foto": {
+      "ruta": "/assets/img/ivonne-oficina.jpg",
+      "alt": "Ivonne Harvey sonriente, con blusa gris y collar artesanal, en su oficina"
+    },
+    "entrada": "Soy educadora, investigadora y migrante venezolana en Perú. Escribo y converso sobre educación, tecnología, investigación y derechos humanos, para pensarlos en comunidad.",
+    "titulo": "Educar con sentido",
+    "tituloAcento": "Pensar en comunidad"
+  },
+  "quien": {
+    "rotulo": "Quién soy",
+    "foto": {
+      "ruta": "/assets/img/ivonne-retrato.jpg",
+      "alt": "Retrato de Ivonne Harvey, sonriente, con chaqueta blanca y los brazos cruzados"
+    },
+    "frase": "Conecto conocimiento, innovación y personas para transformar realidades. Si volviera a nacer, sería docente otra vez:",
+    "fraseTenue": "la educación es lo que me trajo hasta aquí.",
+    "texto": "Me formé en Venezuela como educadora en tecnología educativa y me doctoré en Didáctica y Organización de Instituciones Educativas en la Universidad de Sevilla. Migrar me obligó a reinventar mi vida académica y profesional lejos de casa. Hoy enseño en posgrado, investigo, co-conduzco el podcast EDUCULTEC y dirijo, junto a Saúl Lugo, SAIR Consultores.",
+    "cita": "«No busco que me reconozcan solamente por lo que sé o por lo que he logrado, sino también por lo que puedo aportar.»"
+  },
+  "temas": {
+    "rotulo": "Temas",
+    "titulo": "Sobre qué escribo",
+    "tituloTenue": "y por qué importa",
+    "texto": "Educar hoy no es neutral. Detrás de cada aula virtual, cada investigación y cada herramienta de IA hay decisiones que incluyen a unas personas y dejan fuera a otras.",
+    "tema1Titulo": "Tecnología con criterio pedagógico",
+    "tema1Texto": "La IA en las universidades, el microlearning y la ética de lo que podemos hacer, pero quizá no debemos.",
+    "tema2Titulo": "Investigar con sentido",
+    "tema2Texto": "Epistemología, investigación cualitativa y las decisiones que tomamos cuando construimos conocimiento.",
+    "tema3Titulo": "Migración, derechos y comunidad",
+    "tema3Texto": "La educación como derecho, la experiencia de migrar y el voluntariado como acto de servicio."
+  },
+  "hago": {
+    "rotulo": "Lo que hago",
+    "titulo": "De la clase a la conversación",
+    "texto": "Los títulos tienen sentido cuando se ponen al servicio de los demás. Por eso mi trabajo se mueve entre el aula, el escenario, el micrófono y el voluntariado.",
+    "paso1Titulo": "Docencia en posgrado",
+    "paso1Texto": "Enseño investigación en escuelas de posgrado; este año cerré el curso de Bases Epistemológicas de la Investigación Cualitativa en la Universidad Continental.",
+    "paso2Titulo": "Conferencias y charlas",
+    "paso2Texto": "Moodle Moot Perú 2026 (microlearning), Global Series de Globaltech Florida University (ética de la IA), Global Business Experience 2026 en la Universidad Continental y TEDxSurco.",
+    "paso3Titulo": "EDUCULTEC",
+    "paso3Texto": "Co-conduzco con la Dra. Ruth Díaz Bello el podcast de SAIR Consultores. La temporada 8 conversa con investigadores sobre el rol de la epistemología, cada jueves en vivo.",
+    "paso4Titulo": "Voluntariado",
+    "paso4Texto": "Lideré el equipo de voluntarios de TEDxChancay. El voluntariado es, para mí, una forma de servir y de seguir aprendiendo.",
+    "panel1Cita": "«Conocer no es solo medir: también es interpretar significados y escuchar experiencias.»",
+    "panel1Dato": "Posgrado",
+    "panel1Detalle": "Bases Epistemológicas de la Investigación Cualitativa · Universidad Continental",
+    "panel2Cita": "«Innovar no es sumar contenidos: es diseñar experiencias con sentido.»",
+    "panel2Dato": "4",
+    "panel2Detalle": "espacios en 2026 para conversar de microlearning, ética de la IA y comunicación",
+    "panel3Dato": "8",
+    "panel3Detalle": "temporadas de conversaciones con investigadores, cada jueves en vivo",
+    "panel4Cita": "«El voluntariado es un acto de amor al servicio.»",
+    "panel4Dato": "TEDx",
+    "panel4Detalle": "Chancay · lideré el equipo de voluntarias y voluntarios"
+  },
+  "podcast": {
+    "rotulo": "EDUCULTEC · el podcast de SAIR Consultores",
+    "cita": "Investigar no es solo aplicar métodos: es decidir cómo conocemos, desde dónde miramos y qué aportamos a la comprensión de nuestra sociedad.",
+    "temporada": "Temporada 8 · Investigar con sentido: el rol de la epistemología",
+    "conducen": "Conducen la Dra. Ruth Díaz Bello y la Dra. Ivonne Harvey",
+    "cifra1": "8",
+    "cifra1Texto": "temporadas",
+    "cifra2": "70+",
+    "cifra2Texto": "episodios desde 2024",
+    "cifra3": "Jueves",
+    "cifra3Texto": "en vivo, YouTube y LinkedIn"
+  },
+  "escritos": {
+    "rotulo": "Escritos",
+    "titulo": "Educar",
+    "tituloTenue": "con sentido",
+    "texto": "Reflexiones, análisis y aprendizajes del trabajo con docentes, investigadores y estudiantes."
+  },
+  "eventos": {
+    "rotulo": "Eventos",
+    "titulo": "Donde estuve",
+    "tituloTenue": "y lo que aprendí",
+    "texto": "Congresos, charlas y encuentros: una reseña de cada uno y lo que me llevo para seguir pensando la educación."
+  },
+  "seo": {
+    "titulo": "Ivonne Harvey · Educar con sentido",
+    "descripcion": "Ivonne Harvey, educadora e investigadora venezolana en Perú. Escribe y conversa sobre educación, tecnología, investigación y derechos humanos."
+  }
+}

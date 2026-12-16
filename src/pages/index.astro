@@ -1,17 +1,31 @@
+---
+/* Generado por html-a-vitrina (planes/plataforma-16bc/herramientas) a partir de la
+   página estática. Los textos salen del módulo de contenido de Vitrina:
+   src/contenido/paginas/inicio.ts y la semilla. */
+import { contenido, saltos } from '16bc-plataforma/contenido';
+import { enLinea } from '../datos/contenido';
+
+export const prerender = false;
+
+const [seo, portada, quien, temas, hago, podcast, escritos, eventos, pie] = (await Promise.all(
+  [["inicio","seo"],["inicio","portada"],["inicio","quien"],["inicio","temas"],["inicio","hago"],["inicio","podcast"],["inicio","escritos"],["inicio","eventos"],["sitio","pie"]].map(([p, b]) => contenido(Astro, p as never, b as never)),
+)) as any[];
+void saltos; void enLinea;
+---
 <!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ivonne Harvey · Educar con sentido</title>
+<title>{seo.titulo}</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Ivonne Harvey, educadora e investigadora venezolana en Perú. Escribe y conversa sobre educación, tecnología, investigación y derechos humanos.">
+<meta name="description" content={seo.descripcion}>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ivonne Harvey">
 <meta property="og:locale" content="es_PE">
 <meta property="og:url" content="https://16ballcreations.github.io/ivonne-harvey/">
-<meta property="og:title" content="Ivonne Harvey · Educar con sentido">
-<meta property="og:description" content="Ivonne Harvey, educadora e investigadora venezolana en Perú. Escribe y conversa sobre educación, tecnología, investigación y derechos humanos.">
+<meta property="og:title" content={seo.titulo}>
+<meta property="og:description" content={seo.descripcion}>
 <meta property="og:image" content="https://16ballcreations.github.io/ivonne-harvey/assets/img/compartir.jpg?v=1">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,120 +53,120 @@
 
 <main>
 <!-- portada -->
-<section class="portada oscuro" id="inicio">
+<section class="portada oscuro" id="inicio" {...portada.$()}>
   <div class="fondo-portada" aria-hidden="true"></div>
-  <figure class="retrato"><img src="assets/img/ivonne-oficina.jpg" alt="Ivonne Harvey sonriente, con blusa gris y collar artesanal, en su oficina" width="800" height="800" fetchpriority="high"></figure>
+  <figure class="retrato"><img src={portada.foto.url} alt={portada.foto.alt} width="800" height="800" fetchpriority="high" {...portada.$('foto')}></figure>
   <div class="envolver portada-in">
     <div class="portada-arriba">
       <a class="chip" href="https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/" target="_blank" rel="noopener">Newsletter · Educar con sentido <svg><use href="#der"/></svg></a>
-      <p class="entrada">Soy educadora, investigadora y migrante venezolana en Perú. Escribo y converso sobre educación, tecnología, investigación y derechos humanos, para pensarlos en comunidad.</p>
+      <p class="entrada" {...portada.$('entrada')}>{portada.entrada}</p>
       <a class="btn btn-papel" href="#escritos">Leer lo que escribo <svg><use href="#diag"/></svg></a>
     </div>
-    <h1 class="serif titular">Educar con sentido<br><span class="acento">Pensar en comunidad</span></h1>
+    <h1 class="serif titular"><span {...portada.$('titulo')}>{portada.titulo}</span><br><span class="acento" {...portada.$('tituloAcento')}>{portada.tituloAcento}</span></h1>
   </div>
 </section>
 
 <!-- quién soy -->
-<section class="bloque" id="quien">
+<section class="bloque" id="quien" {...quien.$()}>
   <div class="envolver">
-    <p class="rotulo">Quién soy</p>
+    <p class="rotulo" {...quien.$('rotulo')}>{quien.rotulo}</p>
     <div class="quien-grid">
-      <figure class="foto-quien"><img src="assets/img/ivonne-retrato.jpg" alt="Retrato de Ivonne Harvey, sonriente, con chaqueta blanca y los brazos cruzados" width="772" height="772" loading="lazy"></figure>
+      <figure class="foto-quien"><img src={quien.foto.url} alt={quien.foto.alt} width="772" height="772" loading="lazy" {...quien.$('foto')}></figure>
       <div class="quien-texto">
-      <p class="serif lead">Conecto conocimiento, innovación y personas para transformar realidades. Si volviera a nacer, sería docente otra vez: <span class="tenue">la educación es lo que me trajo hasta aquí.</span></p>
-      <p class="cuerpo">Me formé en Venezuela como educadora en tecnología educativa y me doctoré en Didáctica y Organización de Instituciones Educativas en la Universidad de Sevilla. Migrar me obligó a reinventar mi vida académica y profesional lejos de casa. Hoy enseño en posgrado, investigo, co-conduzco el podcast EDUCULTEC y dirijo, junto a Saúl Lugo, SAIR Consultores.</p>
+      <p class="serif lead"><span {...quien.$('frase')}>{quien.frase}</span> <span class="tenue" {...quien.$('fraseTenue')}>{quien.fraseTenue}</span></p>
+      <p class="cuerpo" {...quien.$('texto')}>{quien.texto}</p>
       <a class="btn btn-tinta" href="#conversemos">Conversemos <svg><use href="#diag"/></svg></a>
-      <blockquote class="cita-quien serif">«No busco que me reconozcan solamente por lo que sé o por lo que he logrado, sino también por lo que puedo aportar.»</blockquote>
+      <blockquote class="cita-quien serif" {...quien.$('cita')}>{quien.cita}</blockquote>
       </div>
     </div>
   </div>
 </section>
 
 <!-- temas -->
-<section class="bloque niebla" id="temas">
+<section class="bloque niebla" id="temas" {...temas.$()}>
   <div class="envolver">
-    <p class="rotulo">Temas</p>
+    <p class="rotulo" {...temas.$('rotulo')}>{temas.rotulo}</p>
     <div class="cabeza">
       <div>
-        <h2 class="serif h2">Sobre qué escribo<br><span class="tenue">y por qué importa</span></h2>
-        <p class="cuerpo">Educar hoy no es neutral. Detrás de cada aula virtual, cada investigación y cada herramienta de IA hay decisiones que incluyen a unas personas y dejan fuera a otras.</p>
+        <h2 class="serif h2"><span {...temas.$('titulo')}>{temas.titulo}</span><br><span class="tenue" {...temas.$('tituloTenue')}>{temas.tituloTenue}</span></h2>
+        <p class="cuerpo" {...temas.$('texto')}>{temas.texto}</p>
       </div>
       <a class="btn btn-tinta" href="escritos/">Ver los escritos <svg><use href="#diag"/></svg></a>
     </div>
     <div class="tres">
       <a class="tema" href="escritos/?tema=Tecnología">
         <div class="marco" aria-hidden="true"><div class="lamina l4"><span class="serif">01</span></div></div>
-        <div class="tema-pie"><h3 class="serif">Tecnología con criterio pedagógico</h3><svg><use href="#der"/></svg></div>
-        <p>La IA en las universidades, el microlearning y la ética de lo que podemos hacer, pero quizá no debemos.</p>
+        <div class="tema-pie"><h3 class="serif" {...temas.$('tema1Titulo')}>{temas.tema1Titulo}</h3><svg><use href="#der"/></svg></div>
+        <p {...temas.$('tema1Texto')}>{temas.tema1Texto}</p>
       </a>
       <a class="tema" href="escritos/?tema=Investigación">
         <div class="marco" aria-hidden="true"><div class="lamina l1"><span class="serif">02</span></div></div>
-        <div class="tema-pie"><h3 class="serif">Investigar con sentido</h3><svg><use href="#der"/></svg></div>
-        <p>Epistemología, investigación cualitativa y las decisiones que tomamos cuando construimos conocimiento.</p>
+        <div class="tema-pie"><h3 class="serif" {...temas.$('tema2Titulo')}>{temas.tema2Titulo}</h3><svg><use href="#der"/></svg></div>
+        <p {...temas.$('tema2Texto')}>{temas.tema2Texto}</p>
       </a>
       <a class="tema" href="escritos/?tema=Comunidad">
         <div class="marco" aria-hidden="true"><div class="lamina l3"><span class="serif">03</span></div></div>
-        <div class="tema-pie"><h3 class="serif">Migración, derechos y comunidad</h3><svg><use href="#der"/></svg></div>
-        <p>La educación como derecho, la experiencia de migrar y el voluntariado como acto de servicio.</p>
+        <div class="tema-pie"><h3 class="serif" {...temas.$('tema3Titulo')}>{temas.tema3Titulo}</h3><svg><use href="#der"/></svg></div>
+        <p {...temas.$('tema3Texto')}>{temas.tema3Texto}</p>
       </a>
     </div>
   </div>
 </section>
 
 <!-- lo que hago -->
-<section class="bloque oscuro" id="hago">
+<section class="bloque oscuro" id="hago" {...hago.$()}>
   <div class="envolver">
-    <p class="rotulo">Lo que hago</p>
+    <p class="rotulo" {...hago.$('rotulo')}>{hago.rotulo}</p>
     <div class="cabeza dos">
-      <h2 class="serif h2">De la clase a la conversación</h2>
+      <h2 class="serif h2" {...hago.$('titulo')}>{hago.titulo}</h2>
       <div>
-        <p class="cuerpo">Los títulos tienen sentido cuando se ponen al servicio de los demás. Por eso mi trabajo se mueve entre el aula, el escenario, el micrófono y el voluntariado.</p>
+        <p class="cuerpo" {...hago.$('texto')}>{hago.texto}</p>
         <a class="btn btn-papel" href="#conversemos">Invitarme a un espacio <svg><use href="#diag"/></svg></a>
       </div>
     </div>
     <div class="dos-col pasos" data-pasos>
       <div class="lista-pasos">
         <div class="paso activo">
-          <button type="button" class="paso-tit serif" id="paso-0" aria-controls="panel-0" aria-expanded="true">Docencia en posgrado</button>
+          <button type="button" class="paso-tit serif" id="paso-0" aria-controls="panel-0" aria-expanded="true" {...hago.$('paso1Titulo')}>{hago.paso1Titulo}</button>
           <span class="paso-barra" aria-hidden="true"></span>
-          <div class="paso-cuerpo"><p>Enseño investigación en escuelas de posgrado; este año cerré el curso de Bases Epistemológicas de la Investigación Cualitativa en la Universidad Continental.</p></div>
+          <div class="paso-cuerpo"><p {...hago.$('paso1Texto')}>{hago.paso1Texto}</p></div>
         </div>
         <div class="paso">
-          <button type="button" class="paso-tit serif" id="paso-1" aria-controls="panel-1" aria-expanded="false">Conferencias y charlas</button>
+          <button type="button" class="paso-tit serif" id="paso-1" aria-controls="panel-1" aria-expanded="false" {...hago.$('paso2Titulo')}>{hago.paso2Titulo}</button>
           <span class="paso-barra" aria-hidden="true"></span>
-          <div class="paso-cuerpo"><p>Moodle Moot Perú 2026 (microlearning), Global Series de Globaltech Florida University (ética de la IA), Global Business Experience 2026 en la Universidad Continental y TEDxSurco.</p></div>
+          <div class="paso-cuerpo"><p {...hago.$('paso2Texto')}>{hago.paso2Texto}</p></div>
         </div>
         <div class="paso">
-          <button type="button" class="paso-tit serif" id="paso-2" aria-controls="panel-2" aria-expanded="false">EDUCULTEC</button>
+          <button type="button" class="paso-tit serif" id="paso-2" aria-controls="panel-2" aria-expanded="false" {...hago.$('paso3Titulo')}>{hago.paso3Titulo}</button>
           <span class="paso-barra" aria-hidden="true"></span>
-          <div class="paso-cuerpo"><p>Co-conduzco con la Dra. Ruth Díaz Bello el podcast de SAIR Consultores. La temporada 8 conversa con investigadores sobre el rol de la epistemología, cada jueves en vivo.</p></div>
+          <div class="paso-cuerpo"><p {...hago.$('paso3Texto')}>{hago.paso3Texto}</p></div>
         </div>
         <div class="paso">
-          <button type="button" class="paso-tit serif" id="paso-3" aria-controls="panel-3" aria-expanded="false">Voluntariado</button>
+          <button type="button" class="paso-tit serif" id="paso-3" aria-controls="panel-3" aria-expanded="false" {...hago.$('paso4Titulo')}>{hago.paso4Titulo}</button>
           <span class="paso-barra" aria-hidden="true"></span>
-          <div class="paso-cuerpo"><p>Lideré el equipo de voluntarios de TEDxChancay. El voluntariado es, para mí, una forma de servir y de seguir aprendiendo.</p></div>
+          <div class="paso-cuerpo"><p {...hago.$('paso4Texto')}>{hago.paso4Texto}</p></div>
         </div>
       </div>
       <div class="paneles">
         <figure class="panel l1 activo" id="panel-0" aria-labelledby="paso-0">
           <p class="panel-rot">Docencia en posgrado</p>
-          <blockquote class="serif panel-cita">«Conocer no es solo medir: también es interpretar significados y escuchar experiencias.»</blockquote>
-          <figcaption><b class="serif">Posgrado</b><span>Bases Epistemológicas de la Investigación Cualitativa · Universidad Continental</span></figcaption>
+          <blockquote class="serif panel-cita" {...hago.$('panel1Cita')}>{hago.panel1Cita}</blockquote>
+          <figcaption><b class="serif" {...hago.$('panel1Dato')}>{hago.panel1Dato}</b><span {...hago.$('panel1Detalle')}>{hago.panel1Detalle}</span></figcaption>
         </figure>
         <figure class="panel l3" id="panel-1" aria-labelledby="paso-1" hidden>
           <p class="panel-rot">Conferencias y charlas</p>
-          <blockquote class="serif panel-cita">«Innovar no es sumar contenidos: es diseñar experiencias con sentido.»</blockquote>
-          <figcaption><b class="serif">4</b><span>espacios en 2026 para conversar de microlearning, ética de la IA y comunicación</span></figcaption>
+          <blockquote class="serif panel-cita" {...hago.$('panel2Cita')}>{hago.panel2Cita}</blockquote>
+          <figcaption><b class="serif" {...hago.$('panel2Dato')}>{hago.panel2Dato}</b><span {...hago.$('panel2Detalle')}>{hago.panel2Detalle}</span></figcaption>
         </figure>
         <figure class="panel pod" id="panel-2" aria-labelledby="paso-2" hidden>
           <img src="assets/img/educultec-sair.jpg" alt="" loading="lazy"><p class="panel-rot">EDUCULTEC</p>
           
-          <figcaption><b class="serif">8</b><span>temporadas de conversaciones con investigadores, cada jueves en vivo</span></figcaption>
+          <figcaption><b class="serif" {...hago.$('panel3Dato')}>{hago.panel3Dato}</b><span {...hago.$('panel3Detalle')}>{hago.panel3Detalle}</span></figcaption>
         </figure>
         <figure class="panel l4" id="panel-3" aria-labelledby="paso-3" hidden>
           <p class="panel-rot">Voluntariado</p>
-          <blockquote class="serif panel-cita">«El voluntariado es un acto de amor al servicio.»</blockquote>
-          <figcaption><b class="serif">TEDx</b><span>Chancay · lideré el equipo de voluntarias y voluntarios</span></figcaption>
+          <blockquote class="serif panel-cita" {...hago.$('panel4Cita')}>{hago.panel4Cita}</blockquote>
+          <figcaption><b class="serif" {...hago.$('panel4Dato')}>{hago.panel4Dato}</b><span {...hago.$('panel4Detalle')}>{hago.panel4Detalle}</span></figcaption>
         </figure>
       </div>
     </div>
@@ -160,20 +174,20 @@
 </section>
 
 <!-- EDUCULTEC -->
-<section class="bloque blanco" id="podcast">
+<section class="bloque blanco" id="podcast" {...podcast.$()}>
   <div class="envolver">
     <div class="tarjeta-pod">
       <a class="pod-visual" href="https://www.youtube.com/@sairconsultores" target="_blank" rel="noopener" aria-label="Ver EDUCULTEC en YouTube">
         <img src="assets/img/educultec-sair.jpg" alt="" width="900" height="900" loading="lazy"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2v8l7-4z" fill="currentColor"/></svg>Ver en YouTube</span>
       </a>
       <div class="pod-texto">
-        <p class="pod-rot">EDUCULTEC · el podcast de SAIR Consultores</p>
-        <p class="serif pod-cita">Investigar no es solo aplicar métodos: es decidir cómo conocemos, desde dónde miramos y qué aportamos a la comprensión de nuestra sociedad.</p>
-        <p class="pod-firma">Temporada 8 · Investigar con sentido: el rol de la epistemología<br><span>Conducen la Dra. Ruth Díaz Bello y la Dra. Ivonne Harvey</span></p>
+        <p class="pod-rot" {...podcast.$('rotulo')}>{podcast.rotulo}</p>
+        <p class="serif pod-cita" {...podcast.$('cita')}>{podcast.cita}</p>
+        <p class="pod-firma"><span {...podcast.$('temporada')}>{podcast.temporada}</span><br><span {...podcast.$('conducen')}>{podcast.conducen}</span></p>
         <ul class="pod-cifras">
-          <li><b class="serif">8</b><span>temporadas</span></li>
-          <li><b class="serif">70+</b><span>episodios desde 2024</span></li>
-          <li><b class="serif">Jueves</b><span>en vivo, YouTube y LinkedIn</span></li>
+          <li><b class="serif" {...podcast.$('cifra1')}>{podcast.cifra1}</b><span {...podcast.$('cifra1Texto')}>{podcast.cifra1Texto}</span></li>
+          <li><b class="serif" {...podcast.$('cifra2')}>{podcast.cifra2}</b><span {...podcast.$('cifra2Texto')}>{podcast.cifra2Texto}</span></li>
+          <li><b class="serif" {...podcast.$('cifra3')}>{podcast.cifra3}</b><span {...podcast.$('cifra3Texto')}>{podcast.cifra3Texto}</span></li>
         </ul>
       </div>
     </div>
@@ -181,13 +195,13 @@
 </section>
 
 <!-- escritos -->
-<section class="bloque" id="escritos">
+<section class="bloque" id="escritos" {...escritos.$()}>
   <div class="envolver">
-    <p class="rotulo">Escritos</p>
+    <p class="rotulo" {...escritos.$('rotulo')}>{escritos.rotulo}</p>
     <div class="cabeza">
       <div>
-        <h2 class="serif h2">Educar <span class="tenue">con sentido</span></h2>
-        <p class="cuerpo">Reflexiones, análisis y aprendizajes del trabajo con docentes, investigadores y estudiantes.</p>
+        <h2 class="serif h2"><span {...escritos.$('titulo')}>{escritos.titulo}</span> <span class="tenue" {...escritos.$('tituloTenue')}>{escritos.tituloTenue}</span></h2>
+        <p class="cuerpo" {...escritos.$('texto')}>{escritos.texto}</p>
       </div>
       <a class="btn btn-tinta" href="escritos/">Ver todos los escritos <svg><use href="#diag"/></svg></a>
     </div>
@@ -198,13 +212,13 @@
 </section>
 
 <!-- eventos -->
-<section class="bloque niebla" id="eventos">
+<section class="bloque niebla" id="eventos" {...eventos.$()}>
   <div class="envolver">
-    <p class="rotulo">Eventos</p>
+    <p class="rotulo" {...eventos.$('rotulo')}>{eventos.rotulo}</p>
     <div class="cabeza">
       <div>
-        <h2 class="serif h2">Donde estuve <span class="tenue">y lo que aprendí</span></h2>
-        <p class="cuerpo">Congresos, charlas y encuentros: una reseña de cada uno y lo que me llevo para seguir pensando la educación.</p>
+        <h2 class="serif h2"><span {...eventos.$('titulo')}>{eventos.titulo}</span> <span class="tenue" {...eventos.$('tituloTenue')}>{eventos.tituloTenue}</span></h2>
+        <p class="cuerpo" {...eventos.$('texto')}>{eventos.texto}</p>
       </div>
       <a class="btn btn-tinta" href="eventos/">Ver todos los eventos <svg><use href="#diag"/></svg></a>
     </div>
@@ -216,18 +230,18 @@
 </main>
 
 <!-- cierre -->
-<footer class="pie oscuro" id="conversemos">
+<footer class="pie oscuro" id="conversemos" {...pie.$()}>
   <div class="envolver cierre">
-    <h2 class="serif h3">Pensemos juntos la educación</h2>
+    <h2 class="serif h3" {...pie.$('titulo')}>{pie.titulo}</h2>
     <a class="btn btn-papel" href="https://www.linkedin.com/in/ivonneharvey/" target="_blank" rel="noopener">Escríbeme en LinkedIn <svg><use href="#diag"/></svg></a>
   </div>
   <div class="envolver pie-in">
     <div class="pie-col"><p class="pie-tit">Menú</p><a href="#quien">Quién soy</a><a href="#temas">Temas</a><a href="#hago">Lo que hago</a><a href="escritos/">Escritos</a><a href="eventos/">Eventos</a><a href="enlaces/">Enlaces</a></div>
     <div class="pie-col"><p class="pie-tit">En otros espacios</p><a href="https://www.linkedin.com/in/ivonneharvey/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/ivonneharvey/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@ivonneharvey" target="_blank" rel="noopener">TikTok</a><a href="https://16ballcreations.github.io/sair-consultores/" target="_blank" rel="noopener">SAIR Consultores</a></div>
     <div class="pie-sus">
-      <p class="pie-tit claro">Suscríbete a Educar con sentido</p>
+      <p class="pie-tit claro" {...pie.$('suscribete')}>{pie.suscribete}</p>
       <a class="sus-campo" href="https://www.linkedin.com/pulse/educaci%C3%B3n-derechos-humanos-y-migraci%C3%B3n-para-pensar-en-harvey-l--qb66f/" target="_blank" rel="noopener"><span>El newsletter vive en LinkedIn</span><svg><use href="#der"/></svg></a>
-      <p class="pie-nota">Un espacio para pensar, cuestionar y dialogar.</p>
+      <p class="pie-nota" {...pie.$('suscribeteNota')}>{pie.suscribeteNota}</p>
     </div>
   </div>
   <div class="envolver pie-base">
@@ -235,7 +249,7 @@
     <p class="pie-nota">© 2026 · Propuesta · <a href="marca/">Manual de marca</a> · Sitio por 16 Ball Creations</p>
   </div>
 </footer>
-<script src="assets/js/sitio.js?v=1.0"></script>
-<script src="assets/js/contenido.js?v=1.0"></script>
+<script src="assets/js/sitio.js?v=1.0" is:inline></script>
+<script src="assets/js/contenido.js?v=1.0" is:inline></script>
 </body>
 </html>
