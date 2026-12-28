@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="../assets/css/marca.css?v=1.0">
-  <link rel="stylesheet" href="manual.css?v=1.0">
+  <link rel="stylesheet" href="manual.css?v=1.1">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -38,6 +38,7 @@
         <use href="#sello-l" width="64" height="64"/>
         <text x="85" y="45" font-family="'TASA Orbiter', Arial, sans-serif" font-weight="500" font-size="38" letter-spacing="-0.4" fill="currentColor">Ivonne Harvey</text>
       </symbol>
+      <symbol id="bajar" viewBox="0 0 12 12"><path d="M6 1.5v7M2.8 5.6 6 8.8l3.2-3.2M1.5 11h9" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
       <symbol id="diag" viewBox="0 0 12 12"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
     </defs>
   </svg>
@@ -85,6 +86,10 @@
           <svg class="portada-logo" viewBox="0 0 360 64" role="img" aria-label="Logotipo de Ivonne Harvey"><use href="#logo"/></svg>
           <span class="hilo"></span>
           <h1 class="display-m">Manual<br><span>de marca</span></h1>
+          <div class="descargas">
+            <a class="btn btn-salmon" href="descargas/ivonne-harvey-guia-de-marca.pdf" download>Guía para terceros · PDF <svg aria-hidden="true"><use href="#bajar"/></svg></a>
+            <a class="btn btn-papel" href="#logotipo-descargas">Logotipo y favicon</a>
+          </div>
         </div>
         <div class="portada-datos">
           <div><p class="etiqueta">Versión</p><p>1.0 · noviembre de 2026.</p></div>
@@ -255,6 +260,20 @@
             <figure class="incorrecto"><div class="incorrecto-caja mal-sair"><img src="../assets/img/educultec-sair.jpg" alt="" loading="lazy"></div><figcaption>Usar el logo de SAIR como si fuera el tuyo (portada de LinkedIn, avatar).</figcaption></figure>
           </div>
         </div>
+
+        <div class="bloque" id="logotipo-descargas">
+          <div class="bloque-titulo"><p class="etiqueta">2.6 Descargas</p><h3>Los archivos, listos.</h3></div>
+          <div class="bloque-cuerpo">
+            <p>Las dos versiones en SVG con el texto en curvas, que se ve igual sin tener las fuentes, y en PNG con fondo transparente. El paquete trae también el sello.</p>
+            <div class="descargas">
+              <a class="btn btn-tinta" href="descargas/ivonne-harvey-logotipo.zip" download>Descargar el logotipo · ZIP <svg aria-hidden="true"><use href="#bajar"/></svg></a>
+            </div>
+            <ul class="archivos">
+              <li><span>Tinta · fondos claros</span><a href="descargas/ivonne-harvey-logotipo-tinta.svg" download>SVG</a><a href="descargas/ivonne-harvey-logotipo-tinta.png" download>PNG</a></li>
+              <li><span>Papel · fondos oscuros</span><a href="descargas/ivonne-harvey-logotipo-papel.svg" download>SVG</a><a href="descargas/ivonne-harvey-logotipo-papel.png" download>PNG</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -298,6 +317,20 @@
             <figure><img src="../assets/img/marca/sello.svg" alt="" width="48" height="48"><figcaption class="nota">48</figcaption></figure>
             <figure><img src="../assets/img/marca/sello.svg" alt="" width="96" height="96"><figcaption class="nota">96 · firma de correo</figcaption></figure>
             <figure><div class="redondo"><img src="../assets/img/marca/sello.svg" alt="" width="160" height="160"></div><figcaption class="nota">Recorte circular</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="bloque" id="sello-descargas">
+          <div class="bloque-titulo"><p class="etiqueta">3.4 Descargas</p><h3>El favicon y el sello.</h3></div>
+          <div class="bloque-cuerpo">
+            <p>El paquete del favicon trae el ICO de 16, 32 y 48 px, el SVG, los PNG por tamaño, el ícono de 180 px para iPhone y los de 192 y 512 px para Android, con las líneas para ponerlo en un sitio.</p>
+            <div class="descargas">
+              <a class="btn btn-tinta" href="descargas/ivonne-harvey-favicon.zip" download>Descargar el favicon · ZIP <svg aria-hidden="true"><use href="#bajar"/></svg></a>
+            </div>
+            <ul class="archivos">
+              <li><span>Favicon</span><a href="descargas/favicon/favicon.ico" download="ivonne-harvey-favicon.ico">ICO</a><a href="descargas/favicon/favicon.svg" download="ivonne-harvey-favicon.svg">SVG</a><a href="descargas/favicon/apple-touch-icon.png" download="ivonne-harvey-apple-touch-icon.png">PNG 180</a></li>
+              <li><span>Sello · avatar y marca de agua</span><a href="descargas/ivonne-harvey-sello.svg" download>SVG</a><a href="descargas/ivonne-harvey-sello-1080.png" download>PNG 1080</a></li>
+            </ul>
           </div>
         </div>
       </div>
@@ -864,9 +897,10 @@
             <ol class="incluido">
               <li><span class="num">1</span><div><b>Sitio personal</b><p><a href="../">Portada</a>, <a href="../escritos/">Escritos</a>, <a href="../eventos/">Eventos</a> y <a href="../enlaces/">Enlaces</a> (reemplaza al Linktree).</p></div></li>
               <li><span class="num">2</span><div><b>Este manual</b><p>En la web, en <code>/marca/</code>.</p></div></li>
-              <li><span class="num">3</span><div><b>Logotipo y sello en SVG</b><p>Versiones tinta y papel; sello con fondo y en línea.</p></div></li>
-              <li><span class="num">4</span><div><b>Tokens de marca</b><p><code>assets/css/marca.css</code> y la guía para agentes <code>MARCA.md</code>.</p></div></li>
-              <li><span class="num">5</span><div><b>Cómo publicar escritos y eventos</b><p>Dos archivos que se editan desde GitHub, explicados en el README.</p></div></li>
+              <li><span class="num">3</span><div><b>Logotipo, sello y favicon para descargar</b><p>Versiones tinta y papel en SVG (en curvas) y PNG; sello y favicon en todos los tamaños. En <a href="#logotipo-descargas">2.6</a> y <a href="#sello-descargas">3.4</a>.</p></div></li>
+              <li><span class="num">4</span><div><b>Guía de marca para terceros</b><p>Un PDF corto con lo que necesita quien te nombra o usa tu logotipo: organizadores, medios, aliados. <a href="descargas/ivonne-harvey-guia-de-marca.pdf" download>Descargar</a>.</p></div></li>
+              <li><span class="num">5</span><div><b>Tokens de marca</b><p><code>assets/css/marca.css</code> y la guía para agentes <code>MARCA.md</code>.</p></div></li>
+              <li><span class="num">6</span><div><b>Cómo publicar escritos y eventos</b><p>Dos archivos que se editan desde GitHub, explicados en el README.</p></div></li>
             </ol>
           </div>
         </div>

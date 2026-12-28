@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ivonne Harvey, sello IH en línea">
-  <!-- Sello en línea · v1.0. Hereda el color del texto (currentColor): tinta sobre claro, papel sobre tinta. -->
+  <!-- Sello en línea · v1.0, texto en curvas. Hereda el color del texto (currentColor). -->
   <rect x="1" y="1" width="62" height="62" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-weight="300" font-size="30" letter-spacing="-0.6" fill="currentColor">IH</text>
+  <path fill="currentColor" d="M24.62 42.61V43H17.84V42.61L20.39 42.05V23.55L17.84 22.99V22.6H24.64V22.99L22.07 23.55V42.05ZM30.46 42.05 33.01 42.61V43H26.23V42.61L28.78 42.05V23.55L26.23 22.99V22.6H33.01V22.99L30.46 23.55ZM44.21 42.05 46.76 42.61V43H39.98V42.61L42.53 42.05V23.55L39.98 22.99V22.6H46.76V22.99L44.21 23.55ZM29.3 32.95V32.08H43.67V32.95Z"/>
 </svg>

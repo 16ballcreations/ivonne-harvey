@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<title>Guía de marca para terceros · Ivonne Harvey</title>
+<!-- Fuente del PDF public/marca/descargas/ivonne-harvey-guia-de-marca.pdf.
+     Para uso externo: solo lo que necesita quien nombra a Ivonne o usa su logotipo.
+     Sale de MARCA.md: si cambia la guía, se cambia aquí y se vuelve a generar (ver marca-pdf/LEEME.md). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300&family=TASA+Orbiter:wght@400;500&display=swap">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --tinta: #1C1A26; --papel: #F7F5F6; --niebla: #EDEAEB; --grafito: #8C8A94; --salmon: #D9413C;
+    --salmon-osc: #BF3A34; --salmon-claro: #E8655F; --azul: #3D81CE; --texto-2: #5E5C66; --cuerpo: #3A3844;
+    --linea: #DCD8DB; --linea-osc: #34313F;
+    --serif: "Newsreader", Georgia, serif; --sans: "TASA Orbiter", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #888; font: 400 9.5pt/1.45 var(--sans); color: var(--cuerpo); }
+  .hoja { width: 210mm; height: 297mm; background: var(--papel); position: relative; overflow: hidden;
+          padding: 15mm 17mm 13mm; display: flex; flex-direction: column; gap: 6mm; break-after: page; margin: 0 auto; }
+  .hoja:last-child { break-after: auto; }
+  .oscura { background: var(--tinta); color: var(--papel); }
+  .etiqueta { font: 500 8pt/1.3 var(--sans); color: var(--salmon-osc); letter-spacing: .01em; }
+  .oscura .etiqueta { color: var(--salmon-claro); }
+  .hilo { display: block; width: 16mm; height: 1mm; background: var(--salmon); }
+  h1 { font: 300 40pt/1.04 var(--serif); letter-spacing: -.03em; }
+  h1 span, h2 span { color: var(--grafito); }
+  h2 { font: 300 22pt/1.1 var(--serif); letter-spacing: -.03em; color: var(--tinta); }
+  h3 { font: 500 10pt/1.3 var(--sans); color: var(--tinta); }
+  p { max-width: 150mm; }
+  .tenue { color: var(--texto-2); }
+  .cabeza { display: grid; gap: 3mm; }
+  .bloque { display: grid; grid-template-columns: 44mm 1fr; gap: 6mm; padding-top: 4mm; border-top: .3mm solid var(--linea); }
+  .bloque > div { display: grid; gap: 2.5mm; align-content: start; }
+  .pie { margin-top: auto; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--texto-2); padding-top: 3mm; border-top: .3mm solid var(--linea); }
+  .oscura .pie { color: var(--grafito); border-color: var(--linea-osc); }
+  table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+  th { text-align: left; font: 500 8pt/1.3 var(--sans); color: var(--texto-2); padding: 0 0 1.5mm; }
+  td { padding: 1.8mm 3mm 1.8mm 0; border-top: .3mm solid var(--linea); vertical-align: top; }
+  td.si { color: var(--tinta); font-weight: 500; }
+  td.no { color: var(--texto-2); text-decoration: line-through; text-decoration-color: var(--salmon); }
+  .cita { font: 300 13pt/1.35 var(--serif); color: var(--tinta); letter-spacing: -.01em; }
+  ul.lista { list-style: none; display: grid; gap: 1.5mm; }
+  ul.lista li { padding-left: 4mm; position: relative; }
+  ul.lista li::before { content: ""; position: absolute; left: 0; top: 2.1mm; width: 2mm; height: .5mm; background: var(--salmon); }
+
+  /* portada */
+  .portada { justify-content: space-between; }
+  .portada .logo { width: 92mm; }
+  .portada h1 { font-size: 46pt; margin-top: 6mm; }
+  .portada .entrada { font: 300 15pt/1.35 var(--serif); color: rgb(247 245 246 / .85); max-width: 130mm; }
+  .datos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; padding-top: 5mm; border-top: .3mm solid var(--linea-osc); font-size: 8.5pt; }
+  .datos p:not(.etiqueta) { margin-top: 1.5mm; color: rgb(247 245 246 / .85); }
+  .indice { display: grid; gap: 2mm; font-size: 9pt; }
+  .indice li { list-style: none; display: flex; gap: 4mm; color: rgb(247 245 246 / .85); }
+  .indice b { color: var(--salmon-claro); font-weight: 500; width: 6mm; }
+
+  /* logotipo */
+  .versiones { display: grid; grid-template-columns: 1fr 1fr 34mm; gap: 3mm; }
+  .caja { border-radius: 1.2mm; height: 30mm; display: flex; align-items: center; justify-content: center; padding: 5mm; }
+  .caja img { width: 100%; display: block; }
+  .caja.papel { background: var(--niebla); }
+  .caja.tinta { background: var(--tinta); }
+  .caja.sello img { width: 18mm; }
+  .version p { font-size: 8pt; color: var(--texto-2); margin-top: 1.5mm; }
+  .reserva { background: var(--niebla); border-radius: 1.2mm; padding: 6mm; display: grid; place-items: center; }
+  .reserva div { outline: .3mm dashed var(--salmon); padding: 4.4mm; }   /* 0,5 X con el logotipo a 50 mm: X = 8,9 mm */
+  .reserva img { width: 50mm; display: block; }
+  .minimos { display: flex; gap: 7mm; align-items: flex-end; }
+  .minimos figure { display: grid; gap: 1.5mm; font-size: 8pt; color: var(--texto-2); }
+  .minimos b { font: 300 11.5pt/1 var(--serif); color: var(--tinta); white-space: nowrap; }
+  .mal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .mal figure { display: grid; gap: 1.5mm; font-size: 8pt; color: var(--texto-2); }
+  .mal .caja { height: 20mm; padding: 4mm; position: relative; overflow: hidden; }
+  .mal .caja::after { content: ""; position: absolute; top: 2mm; right: 2mm; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: var(--salmon);
+                      -webkit-mask: linear-gradient(45deg, transparent 44%, #000 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, #000 44% 56%, transparent 56%); }
+  .estirado img { transform: scaleX(1.35) scaleY(.75); }
+  .rotado img { transform: rotate(-12deg); }
+  .sombra img { filter: drop-shadow(.8mm .8mm .4mm rgb(0 0 0 / .45)); }
+  .recoloreado img { filter: invert(37%) sepia(70%) saturate(1500%) hue-rotate(185deg); }
+  .mayus { font: 300 10pt/1 var(--serif); letter-spacing: .1em; color: var(--tinta); white-space: nowrap; }
+  .foto { background: linear-gradient(120deg, #6b5a4e, #b9a693 40%, #3d4a5c 70%, #d8c9b5); }
+
+  /* color y tipografía */
+  .colores { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5mm; }
+  .color .muestra { height: 22mm; border-radius: 1.2mm; display: flex; align-items: flex-end; padding: 2mm; font: 500 8pt/1 var(--sans); }
+  .color dl { display: grid; grid-template-columns: auto 1fr; gap: .6mm 2mm; font-size: 7.6pt; margin-top: 1.8mm; }
+  .color dt { color: var(--texto-2); }
+  .color dd { color: var(--tinta); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .color dl { font-size: 7pt !important; }
+  .letras { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .letra { background: var(--niebla); border-radius: 1.2mm; padding: 4mm; display: grid; gap: 1.5mm; }
+  .letra .muestra-serif { font: 300 24pt/1.05 var(--serif); letter-spacing: -.03em; color: var(--tinta); }
+  .letra .muestra-sans { font: 500 19pt/1.05 var(--sans); letter-spacing: -.01em; color: var(--tinta); }
+  .letra p { font-size: 8pt; color: var(--texto-2); }
+  .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; font-size: 9pt; }
+  .contacto span { color: var(--texto-2); font-size: 8pt; display: block; }
+  .contacto .ancho { grid-column: 1 / -1; }
+  a { color: var(--salmon-osc); text-decoration: none; }
+  .estado { font-size: 7.5pt; color: var(--grafito); }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<article class="hoja oscura portada">
+  <div style="display:grid;gap:6mm">
+    <p class="etiqueta">Guía de marca para terceros · v1.0</p>
+    <img class="logo" src="../public/marca/descargas/ivonne-harvey-logotipo-papel.svg" alt="Ivonne Harvey">
+  </div>
+  <div style="display:grid;gap:7mm">
+    <span class="hilo"></span>
+    <h1>Cómo nombrar a Ivonne Harvey <span>y usar su logotipo.</span></h1>
+    <p class="entrada">Para organizadores de eventos, medios, universidades y aliados que la presentan, la citan o ponen su marca junto a la suya.</p>
+    <ol class="indice">
+      <li><b>01</b>Quién es y cómo se nombra</li>
+      <li><b>02</b>El logotipo y el sello</li>
+      <li><b>03</b>Color, tipografía e imagen</li>
+      <li><b>04</b>Archivos y contacto</li>
+    </ol>
+  </div>
+  <div class="datos">
+    <div><p class="etiqueta">Versión</p><p>1.0 · diciembre de 2026. Propuesta, por aprobar.</p></div>
+    <div><p class="etiqueta">Archivos</p><p>Logotipo, sello y favicon en el manual de marca, sección Descargas.</p></div>
+    <div><p class="etiqueta">Para uso interno</p><p>El manual completo, con tono, redes y plantillas, en /marca/.</p></div>
+  </div>
+</article>
+
+<!-- 2 · Quién es y cómo se nombra -->
+<article class="hoja">
+  <header class="cabeza">
+    <p class="etiqueta">01 — Quién es y cómo se nombra</p>
+    <span class="hilo"></span>
+    <h2>Una sola voz, <span>no una lista de cargos.</span></h2>
+  </header>
+
+  <div class="bloque">
+    <div><h3>Biografía</h3><p class="tenue">Úsala tal cual en programas, notas de prensa y presentaciones.</p></div>
+    <div>
+      <p class="etiqueta">Corta · perfiles, fichas, créditos</p>
+      <p class="cita">Educadora e investigadora venezolana en Perú. Escribo sobre educación, tecnología, investigación y comunidad.</p>
+      <p class="etiqueta" style="margin-top:2mm">Media · programas de eventos, presentaciones</p>
+      <p class="cita">Doctora en Educación por la Universidad de Sevilla. Enseño investigación en posgrado, co-conduzco el podcast EDUCULTEC y cofundé SAIR Consultores. Escribo «Educar con sentido» para pensar la educación en comunidad.</p>
+      <p class="tenue" style="font-size:8.5pt">En primera persona, como escribe ella. En tercera persona, cambia solo el verbo: «Enseña investigación…».</p>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Cómo se escribe su nombre</h3><p class="tenue">Siempre «Ivonne Harvey». El título, solo donde se usa.</p></div>
+    <div>
+      <table>
+        <tr><th>Así sí</th><th>Dónde</th><th>Así no</th></tr>
+        <tr><td class="si">Ivonne Harvey</td><td>En público, siempre</td><td class="no">Ivonne C. Harvey L.</td></tr>
+        <tr><td class="si">Dra. Ivonne Harvey</td><td>Académico, podcast, programas de eventos</td><td class="no">IVONNE HARVEY</td></tr>
+        <tr><td class="si">Doctora en Educación por la Universidad de Sevilla</td><td>Su formación</td><td class="no">Experta en… | Speaker | …</td></tr>
+        <tr><td class="si">Cofundadora y gerente general de SAIR Consultores</td><td>Su rol en la empresa</td><td class="no">CEO de SAIR</td></tr>
+        <tr><td class="si">Co-conductora de EDUCULTEC</td><td>El podcast</td><td class="no">Speaker internacional</td></tr>
+        <tr><td class="si">Docente de posgrado</td><td>Su cátedra</td><td class="no">Gurú, influencer</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Su marca y la de SAIR</h3></div>
+    <div>
+      <ul class="lista">
+        <li>Ivonne Harvey es la persona: trayectoria, títulos, docencia, charlas y escritos. SAIR Consultores es la empresa que cofundó; EDUCULTEC, el podcast que produce SAIR.</li>
+        <li>Cuando la invitan a ella, va su nombre y su logotipo. El logo de SAIR va solo si la participación es de la empresa.</li>
+        <li>Nunca se usa el logo de SAIR como si fuera el de Ivonne, ni su foto en lugar del logo de SAIR.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Frase de marca</h3></div>
+    <div><p class="cita">«Educar con sentido. Pensar en comunidad.»</p><p class="tenue" style="font-size:8.5pt">Con comillas latinas, sin mayúsculas sostenidas y sin cambiar palabras.</p></div>
+  </div>
+
+  <footer class="pie"><span>Ivonne Harvey · Guía de marca para terceros · v1.0</span><span>2</span></footer>
+</article>
+
+<!-- 3 · Logotipo -->
+<article class="hoja">
+  <header class="cabeza">
+    <p class="etiqueta">02 — El logotipo y el sello</p>
+    <span class="hilo"></span>
+    <h2>Su nombre, <span>sin adornos.</span></h2>
+  </header>
+
+  <div class="bloque">
+    <div><h3>Versiones</h3><p class="tenue">Se elige por el fondo. Usa los archivos originales: el logotipo no se teclea.</p></div>
+    <div class="versiones">
+      <div class="version"><div class="caja papel"><img src="../public/marca/descargas/ivonne-harvey-logotipo-tinta.svg" alt=""></div><p><b>Tinta.</b> Fondos claros. Es la principal.</p></div>
+      <div class="version"><div class="caja tinta"><img src="../public/marca/descargas/ivonne-harvey-logotipo-papel.svg" alt=""></div><p><b>Papel.</b> Fondos oscuros, o fotos con un velo de tinta al 60 %.</p></div>
+      <div class="version"><div class="caja papel sello"><img src="../public/marca/descargas/ivonne-harvey-sello.svg" alt=""></div><p><b>Sello.</b> Cuando el nombre no cabe.</p></div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Área de reserva y tamaños mínimos</h3><p class="tenue">X es el lado del sello.</p></div>
+    <div style="grid-template-columns:auto 1fr;gap:6mm;align-items:center">
+      <div class="reserva"><div><img src="../public/marca/descargas/ivonne-harvey-logotipo-tinta.svg" alt=""></div></div>
+      <div style="display:grid;gap:4mm">
+        <p>Medio sello (0,5 X) de aire por cada lado: ni texto, ni bordes, ni otros logos. En impresos pequeños, mínimo 4 mm.</p>
+        <div class="minimos">
+          <figure><b>120 px · 30 mm</b>Logotipo completo</figure>
+          <figure><b>16 px · 6 mm</b>Sello</figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Junto a otros logos</h3></div>
+    <div>
+      <ul class="lista">
+        <li>La misma altura visual que los demás logos, con el área de reserva entre uno y otro.</li>
+        <li>En una franja de aliados o patrocinadores va en su versión tinta o papel, nunca recoloreado para combinar.</li>
+        <li>En la portada de una charla: «Dra. Ivonne Harvey» en texto y el sello abajo a la derecha.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Lo que no se hace</h3></div>
+    <div class="mal">
+      <figure><div class="caja papel estirado"><img src="../public/marca/descargas/ivonne-harvey-logotipo-tinta.svg" alt=""></div>Estirarlo o aplastarlo.</figure>
+      <figure><div class="caja papel rotado"><img src="../public/marca/descargas/ivonne-harvey-logotipo-tinta.svg" alt=""></div>Rotarlo.</figure>
+      <figure><div class="caja papel recoloreado"><img src="../public/marca/descargas/ivonne-harvey-logotipo-tinta.svg" alt=""></div>Cambiarle el color o rellenar el sello.</figure>
+      <figure><div class="caja papel sombra"><img src="../public/marca/descargas/ivonne-harvey-logotipo-tinta.svg" alt=""></div>Sombras o contornos.</figure>
+      <figure><div class="caja papel"><span class="mayus">IVONNE HARVEY</span></div>Reescribirlo con otra letra o en mayúsculas.</figure>
+      <figure><div class="caja foto"><img src="../public/marca/descargas/ivonne-harvey-logotipo-papel.svg" alt=""></div>Sobre una foto cargada, sin velo.</figure>
+    </div>
+  </div>
+
+  <footer class="pie"><span>Ivonne Harvey · Guía de marca para terceros · v1.0</span><span>3</span></footer>
+</article>
+
+<!-- 4 · Color, tipografía, imagen y contacto -->
+<article class="hoja">
+  <header class="cabeza">
+    <p class="etiqueta">03 — Color, tipografía e imagen</p>
+    <span class="hilo"></span>
+    <h2>Grises que escuchan, <span>un salmón que habla.</span></h2>
+  </header>
+
+  <div class="bloque">
+    <div><h3>Color</h3><p class="tenue">Mucho papel y tinta; el salmón, escaso a propósito. El azul solo resalta.</p></div>
+    <div>
+      <div class="colores">
+        <div class="color"><div class="muestra" style="background:var(--tinta);color:var(--papel)">Tinta</div><dl><dt>HEX</dt><dd>#1C1A26</dd><dt>RGB</dt><dd>28 · 26 · 38</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--papel);color:var(--tinta);outline:.3mm solid var(--linea)">Papel</div><dl><dt>HEX</dt><dd>#F7F5F6</dd><dt>RGB</dt><dd>247 · 245 · 246</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--grafito);color:var(--tinta)">Grafito</div><dl><dt>HEX</dt><dd>#8C8A94</dd><dt>RGB</dt><dd>140 · 138 · 148</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--salmon);color:var(--tinta)">Salmón</div><dl><dt>HEX</dt><dd>#D9413C</dd><dt>RGB</dt><dd>217 · 65 · 60</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--azul);color:var(--tinta)">Azul</div><dl><dt>HEX</dt><dd>#3D81CE</dd><dt>RGB</dt><dd>61 · 129 · 206</dd></dl></div>
+      </div>
+      <p class="tenue" style="font-size:8.5pt">Fondos en papel o niebla (#EDEAEB); texto en tinta. Salmón y azul nunca juntos ni de fondo grande. Para imprimir, CMYK y Pantone se fijan con una prueba de color: pídelos antes.</p>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Tipografía</h3><p class="tenue">Dos familias libres, en Google Fonts.</p></div>
+    <div class="letras">
+      <div class="letra"><span class="muestra-serif">Newsreader 300</span><p>La voz que escribe: titulares, citas y cifras. Sin cursivas ni negritas. Sin ella: Georgia.</p></div>
+      <div class="letra"><span class="muestra-sans">TASA Orbiter</span><p>La voz que explica: textos, botones, etiquetas, en 400 y 500. Sin ella: Arial.</p></div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Fotos de Ivonne</h3></div>
+    <div>
+      <ul class="lista">
+        <li>Solo fotos que ella haya compartido o aprobado, con el crédito del fotógrafo si lo tiene.</li>
+        <li>Sin filtros de color, sin blanquear la piel y sin recortes que la deformen. El recorte circular deja la cara completa.</li>
+        <li>Nada de fotos de banco que parezcan de ella.</li>
+      </ul>
+    </div>
+  </div>
+
+  <header class="cabeza" style="margin-top:2mm">
+    <p class="etiqueta">04 — Archivos y contacto</p>
+  </header>
+  <div class="bloque">
+    <div><h3>Dónde están</h3></div>
+    <div class="contacto">
+      <p class="ancho"><span>Logotipo, sello y favicon</span><a href="https://ivonne-harvey.16ballcreations.workers.dev/marca/#logotipo-descargas">ivonne-harvey.16ballcreations.workers.dev/marca</a></p>
+      <p><span>Para coordinar una invitación o un permiso</span><a href="https://www.linkedin.com/in/ivonneharvey/">linkedin.com/in/ivonneharvey</a></p>
+      <p><span>Si dudas, pregunta antes de publicar</span>Un mensaje por LinkedIn basta.</p>
+      <p><span>Lo que nunca se publica</span>Su teléfono, su correo personal ni su dirección.</p>
+    </div>
+  </div>
+
+  <footer class="pie"><span>Ivonne Harvey · Guía de marca para terceros · v1.0 · diciembre de 2026</span><span>4</span></footer>
+</article>
+
+</body>
+</html>

@@ -87,6 +87,13 @@ main { margin-left: var(--indice); }
 .display-m { font: 300 clamp(52px, 7vw, 104px)/1 var(--ih-serif); letter-spacing: -.04em; }
 .display-m span { color: var(--ih-salmon); }
 .portada .hilo { --hilo-largo: 96px; }
+/* descargas */
+.descargas { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.archivos { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 14px; }
+.archivos li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 10px 0; border-top: 1px solid var(--ih-linea); }
+.archivos li span { min-width: 220px; color: var(--ih-texto-2); }
+.archivos a { color: var(--ih-salmon-osc); font-weight: 500; text-underline-offset: 3px; }
+.archivos a:hover { color: var(--ih-tinta); }
 .portada-datos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding-top: 28px; border-top: 1px solid var(--ih-linea-osc); font-size: 14px; }
 .portada-datos p:not(.etiqueta) { margin-top: 6px; color: rgb(247 245 246 / .85); }
 
