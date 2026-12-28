@@ -1,6 +1,30 @@
-# Despliegue en Cloudflare (cuando haya cuenta y dominio)
+# Despliegue en Cloudflare
 
-El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.5.3), en la rama `main`. Se probó en local y **todavía no está publicado**: falta la cuenta de Cloudflare de Ivonne y su dominio. Mientras tanto, GitHub Pages sigue publicando la propuesta estática desde la rama `propuesta`, que está congelada.
+Publicado el 28 dic 2026 sobre **Modularity · Vitrina** (`16bc-plataforma` v0.5.3), desde la rama `main`, en la **cuenta de 16 Ball**:
+
+- Sitio: https://ivonne-harvey.16ballcreations.workers.dev (provisional, con `noindex`)
+- Panel: `/admin` (no abre hasta poner la clave)
+- Base `ivonne-harvey` (D1) y almacén `ivonne-harvey-medios` (R2)
+
+GitHub Pages sigue mostrando la propuesta anterior desde la rama `propuesta`, que está congelada.
+
+## Publicar cambios
+
+```powershell
+npm run build
+```
+
+```powershell
+npx wrangler deploy
+```
+
+Los cambios de textos en `src/contenido/semilla/` **no** pisan lo que ya está en la base: `contenido-sembrar --remoto` solo agrega los bloques que falten. Un texto ya cargado se cambia en el panel, o con `--forzar pagina.bloque` (esto sí borra lo editado en ese bloque).
+
+La clave del panel la escribe quien administre; no se comparte por chat:
+
+```powershell
+npx 16bc-plataforma poner-clave ivonne-harvey --produccion
+```
 
 ## Qué cambió respecto a la versión estática
 
@@ -18,10 +42,18 @@ El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.
   - la miga de pan;
   - la firma «Sitio por 16 Ball Creations».
 
-## Pasos, con la cuenta de Ivonne
+## Pasar el sitio a la cuenta de Ivonne
 
-1. `npx wrangler login` con la cuenta de Ivonne.
-2. Crear la base y el bucket:
+El dominio tiene que estar en la **misma cuenta** de Cloudflare que el sitio.
+
+1. Pedir que nadie edite en el panel mientras se hace el cambio.
+2. Exportar los textos de la cuenta de 16 Ball:
+
+   ```powershell
+   npx wrangler d1 export ivonne-harvey --remote --output tmp/ivonne-harvey.sql
+   ```
+
+3. Entrar con la cuenta de destino (`npx wrangler login`) y crear la base y el almacén:
 
    ```powershell
    npx wrangler d1 create ivonne-harvey
@@ -31,23 +63,21 @@ El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.
    npx wrangler r2 bucket create ivonne-harvey-medios
    ```
 
-   Poner el `database_id` en `wrangler.jsonc`.
-3. En `astro.config.mjs`, poner el dominio en `site` y en `marca.dominio`.
-4. Aplicar las migraciones y cargar los textos:
+   Poner el `database_id` nuevo en `wrangler.jsonc`.
+4. Cargar los textos exportados (traen también las tablas: no hay que aplicar migraciones ni sembrar):
 
    ```powershell
-   npx wrangler d1 migrations apply ivonne-harvey --remote
+   npx wrangler d1 execute ivonne-harvey --remote --file tmp/ivonne-harvey.sql
    ```
 
-   ```powershell
-   npx 16bc-plataforma contenido-sembrar --remoto
-   ```
-
-5. La clave del panel: `npx 16bc-plataforma poner-clave ivonne-harvey --produccion`. La escribe quien administre; no se comparte por chat.
-6. Publicar: `npm run build` y luego `npx wrangler deploy`.
-7. **Dominio:** en Cloudflare, Workers → `ivonne-harvey` → Settings → Domains & Routes → agregar el dominio.
-8. **Indexación:** cuando Ivonne apruebe la propuesta, quitar `noindex` de las páginas y del `robots`.
-9. **GitHub Pages:** dejar en `propuesta` una página que redirija al dominio nuevo, para que los enlaces que ya se compartieron no se rompan.
+5. Copiar las imágenes subidas desde el panel, si las hay, de un almacén al otro.
+6. Agregar el dominio a la cuenta y ponerlo en `astro.config.mjs` (`site` y `marca.dominio`). Cambiar también:
+   - `og:url` y `og:image`, en `src/pages/**/index.astro` y `public/marca/index.html`: hoy apuntan a GitHub Pages.
+   - El enlace al sitio de SAIR en `/enlaces/` (se edita en el panel) y en el pie de las páginas: hoy va a la propuesta en GitHub Pages.
+7. Publicar y volver a poner la clave del panel (ver «Publicar cambios»).
+8. **Dominio:** en Cloudflare, Workers → `ivonne-harvey` → Settings → Domains & Routes → agregar el dominio.
+9. **Indexación:** cuando Ivonne apruebe la propuesta, quitar `noindex` de las páginas y del `robots`.
+10. **GitHub Pages:** dejar en `propuesta` una página que redirija al dominio nuevo, para que los enlaces que ya se compartieron no se rompan.
 
 ## Probar en local
 

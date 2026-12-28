@@ -1,15 +1,15 @@
 {
   // Ivonne Harvey sobre Modularity · Vitrina (16bc-plataforma).
-  // AÚN NO SE PUBLICA: la cuenta de Cloudflare y el dominio serán de la clienta.
-  // Al tenerlos: `npx wrangler d1 create ivonne-harvey`, poner su id aquí,
-  // `npx wrangler r2 bucket create ivonne-harvey-medios` y ver DESPLIEGUE.md.
+  // Publicado en la cuenta de 16 Ball: https://ivonne-harvey.16ballcreations.workers.dev
+  // Al pasar a la cuenta del cliente cambia el database_id: ver DESPLIEGUE.md.
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "ivonne-harvey",
   "compatibility_date": "2026-09-30",
   "compatibility_flags": ["nodejs_compat"],
   "d1_databases": [
-    { "binding": "DB", "database_name": "ivonne-harvey", "database_id": "pendiente-cuenta-de-la-clienta", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "ivonne-harvey", "database_id": "1555743a-484a-4726-8e35-634a8bd7998c", "migrations_dir": "migrations" }
   ],
   "r2_buckets": [{ "binding": "MEDIOS", "bucket_name": "ivonne-harvey-medios" }],
+  "workers_dev": true,
   "observability": { "enabled": true }
 }
