@@ -1,6 +1,6 @@
 # Despliegue en Cloudflare (cuando haya cuenta y dominio)
 
-El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.5.3), en la rama `vitrina`. Se probó en local y **todavía no está publicado**: falta la cuenta de Cloudflare de Ivonne y su dominio. Mientras tanto, GitHub Pages sigue publicando la propuesta estática de `main`.
+El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.5.3), en la rama `main`. Se probó en local y **todavía no está publicado**: falta la cuenta de Cloudflare de Ivonne y su dominio. Mientras tanto, GitHub Pages sigue publicando la propuesta estática desde la rama `propuesta`, que está congelada.
 
 ## Qué cambió respecto a la versión estática
 
@@ -47,7 +47,7 @@ El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.
 6. Publicar: `npm run build` y luego `npx wrangler deploy`.
 7. **Dominio:** en Cloudflare, Workers → `ivonne-harvey` → Settings → Domains & Routes → agregar el dominio.
 8. **Indexación:** cuando Ivonne apruebe la propuesta, quitar `noindex` de las páginas y del `robots`.
-9. **GitHub Pages:** dejar en `main` una página que redirija al dominio nuevo, para que los enlaces que ya se compartieron no se rompan.
+9. **GitHub Pages:** dejar en `propuesta` una página que redirija al dominio nuevo, para que los enlaces que ya se compartieron no se rompan.
 
 ## Probar en local
 
