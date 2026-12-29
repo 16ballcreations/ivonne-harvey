@@ -44,6 +44,10 @@ npx 16bc-plataforma poner-clave ivonne-harvey --produccion
 
 ## Pasar el sitio a la cuenta de Ivonne
 
+El repositorio también pasa a su cuenta de GitHub (transferirlo desde 16ballcreations, o crearlo en su cuenta y
+subir `main` y `propuesta`). Después, actualizar la tabla «Dónde vive cada cosa» de la skill
+(`.claude/skills/ivonne-harvey-web/SKILL.md`) y `AGENTS.md` con las direcciones nuevas.
+
 El dominio tiene que estar en la **misma cuenta** de Cloudflare que el sitio.
 
 1. Pedir que nadie edite en el panel mientras se hace el cambio.

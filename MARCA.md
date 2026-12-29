@@ -1,8 +1,8 @@
 # Ivonne Harvey: identidad
 
 Propuesta de 16 Ball Creations, noviembre de 2026. Versión 1.0. Base para el sitio y para todo lo que salga
-después (charlas, LinkedIn, newsletter, redes, papelería). Manual visual: `marca/index.html`.
-Tokens: `assets/css/marca.css`. Lo marcado **(propuesta)** espera la aprobación de Ivonne.
+después (charlas, LinkedIn, newsletter, redes, papelería). Manual visual: `public/marca/index.html`.
+Tokens: `public/assets/css/marca.css`. Lo marcado **(propuesta)** espera la aprobación de Ivonne.
 
 Índice: De dónde sale · Esencia · Logotipo · Sello · Color · Tipografía · El hilo · Composición · Tono ·
 Imagen · Redes · Aplicaciones · Lo que nunca se publica · Archivos · Cambios
@@ -62,7 +62,7 @@ Imagen · Redes · Aplicaciones · Lo que nunca se publica · Archivos · Cambio
 - **Usos incorrectos**: estirarlo · escribir el nombre en la serif o en mayúsculas · rellenar el sello de
   salmón o azul · sombras o contornos · rotarlo · ponerlo sobre una foto cargada sin velo · usar el logo de
   SAIR en su lugar.
-- Archivos: `assets/img/marca/logotipo-tinta.svg`, `logotipo-papel.svg`. En imprenta, texto en curvas.
+- Archivos: `public/assets/img/marca/logotipo-tinta.svg`, `logotipo-papel.svg`. En imprenta, texto en curvas.
 
 ## Sello
 
@@ -71,7 +71,7 @@ Imagen · Redes · Aplicaciones · Lo que nunca se publica · Archivos · Cambio
 - Versión en línea (`sello-linea.svg`, hereda el color del texto) para la barra del sitio y el logotipo.
 - Usos: favicon (SVG, y PNG 16, 32, 48 y 180) · avatar de respaldo cuando no hay foto · marca de agua en
   diapositivas (esquina inferior derecha, 6 % del lado corto, opacidad 100 %, sobre zona limpia).
-- Mínimo 16 px en pantalla, 6 mm impreso. Archivo: `assets/img/marca/sello.svg`.
+- Mínimo 16 px en pantalla, 6 mm impreso. Archivo: `public/assets/img/marca/sello.svg`.
 
 ## Color
 
@@ -233,12 +233,14 @@ o azul (el acento escaso, escaso a propósito).
 
 ## Archivos
 
-- `assets/css/marca.css`: tokens (color, tipografía, medidas, hilo) y clases base.
-- `assets/img/marca/logotipo-tinta.svg` y `logotipo-papel.svg`: logotipo por fondo.
-- `assets/img/marca/sello.svg`: sello con fondo (favicon, avatar de respaldo, marca de agua).
-- `assets/img/marca/sello-linea.svg`: sello en línea (barra del sitio).
-- `assets/img/ivonne-oficina.jpg`, `ivonne-retrato.jpg`: fotos actuales (pendientes en alta).
-- `marca/`: manual visual.
+- `public/assets/css/marca.css`: tokens (color, tipografía, medidas, hilo) y clases base.
+- `public/assets/img/marca/logotipo-tinta.svg` y `logotipo-papel.svg`: logotipo por fondo.
+- `public/assets/img/marca/sello.svg`: sello con fondo (favicon, avatar de respaldo, marca de agua).
+- `public/assets/img/marca/sello-linea.svg`: sello en línea (barra del sitio).
+- `public/assets/img/ivonne-oficina.jpg`, `ivonne-retrato.jpg`: fotos actuales (pendientes en alta).
+- `public/marca/`: manual visual.
+- `public/marca/descargas/`: logotipo, sello y favicon para descargar, y la guía para terceros en PDF
+  (su fuente está en `marca-pdf/`).
 
 ## Cambios
 

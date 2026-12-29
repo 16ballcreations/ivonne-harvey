@@ -13,6 +13,11 @@ titular en serif de dos tonos, bandas papel / niebla / tinta, acordeón y tarjet
 
 `main` se publica en https://ivonne-harvey.16ballcreations.workers.dev con `npx wrangler deploy`: ver [`DESPLIEGUE.md`](DESPLIEGUE.md).
 
+Hoy el repositorio y el alojamiento están en las cuentas de 16 Ball Creations (provisional). Pasarán a las cuentas
+propias de Ivonne (GitHub y Cloudflare): los pasos están en `DESPLIEGUE.md`.
+
+Para agentes (Claude, Copilot, Cursor…): [`AGENTS.md`](AGENTS.md) y la skill `.claude/skills/ivonne-harvey-web/`.
+
 ## Estructura
 
 | Ruta | Qué es |
@@ -25,7 +30,7 @@ titular en serif de dos tonos, bandas papel / niebla / tinta, acordeón y tarjet
 | `src/pages/escritos/` | Vitrina del blog: todo lo publicado en LinkedIn, con filtro por tema |
 | `src/pages/eventos/` | Reseñas de eventos y lo aprendido en cada uno |
 | `src/pages/enlaces/` | Reemplazo del Linktree: sus redes primero y las de SAIR después |
-| `src/contenido/semilla/` | **Los textos, escritos y eventos.** Un archivo por página; los `*.externos.json` son notas y no se usan |
+| `src/contenido/semilla/` | La **semilla**: el contenido con que arranca una base vacía. Lo publicado vive en la base (D1) y se edita en el panel; cambiar estos archivos **no** lo cambia. Los `*.externos.json` son notas y no se usan |
 | `src/contenido/paginas/` | El esquema: qué campos tiene cada página y su largo máximo |
 | `src/pages/assets/data/` | Arma `/assets/data/escritos.json` y `eventos.json` desde el contenido |
 | `public/assets/js/contenido.js` | Lee los JSON y pinta las tarjetas (portada, escritos y eventos) |
@@ -38,8 +43,9 @@ derivados que cumplen contraste: salmón oscuro `#BF3A34`, gris de texto `#5E5C6
 
 ## Cómo publicar un escrito nuevo
 
-Con el sitio desplegado, se hace en el panel (`/admin`). Antes del despliegue, se agrega un bloque a
-`lista.items` en `src/contenido/semilla/escritos.lista.json` (el orden lo da la fecha, no la posición):
+Se hace en el panel (`/admin` → Escritos) y se pulsa «Publicar». La semilla (`src/contenido/semilla/escritos.lista.json`)
+solo llena una base vacía: editarla no cambia lo publicado. Cada escrito tiene estos campos (el orden lo da la
+fecha, no la posición):
 
 ```json
 {
@@ -63,7 +69,7 @@ Con el sitio desplegado, se hace en el panel (`/admin`). Antes del despliegue, s
 
 ## Cómo publicar un evento
 
-Igual que un escrito, en el panel o en `src/contenido/semilla/eventos.lista.json`:
+Igual que un escrito: en el panel (`/admin` → Eventos). Cada evento tiene estos campos:
 
 ```json
 {
