@@ -18,6 +18,8 @@ propias de Ivonne (GitHub y Cloudflare): los pasos están en `DESPLIEGUE.md`.
 
 Para agentes (Claude, Copilot, Cursor…): [`AGENTS.md`](AGENTS.md) y la skill `.claude/skills/ivonne-harvey-web/`.
 
+La skill también se descarga en el panel (`/admin` → Asistente): el ZIP se arma en cada publicación con la skill, `MARCA.md` y los tokens (`src/pages/admin/asistente/`).
+
 ## Estructura
 
 | Ruta | Qué es |

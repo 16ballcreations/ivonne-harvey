@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import plataforma16bc from '16bc-plataforma';
+import { menuAsistente } from './scripts/menu-asistente.mjs';
 
 const entorno = /** @type {Record<string, string | undefined>} */ (/** @type {any} */ (globalThis).process?.env ?? {});
 
@@ -16,6 +17,8 @@ export default defineConfig({
   // El HTML sale con los mismos espacios que la página estática (Astro 7 por defecto usa 'jsx').
   compressHTML: false,
   trailingSlash: 'ignore',
+  // «Asistente» en el menú del panel (src/pages/admin/asistente/).
+  vite: { plugins: [menuAsistente()] },
   integrations: [
     plataforma16bc({
       marca: {

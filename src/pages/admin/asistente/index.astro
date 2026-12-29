@@ -1,0 +1,77 @@
+---
+/** /admin/asistente — descargar la skill del sitio y cómo usarla. */
+// Por ruta de archivo: el paquete no exporta su layout.
+import Panel from '../../../../node_modules/16bc-plataforma/src/layouts/Panel.astro';
+
+export const prerender = false;
+---
+
+<Panel titulo="Asistente" seccion="asistente">
+  <h1 class="p-titulo">Tu asistente</h1>
+  <p class="p-entradilla">
+    Son instrucciones para que una inteligencia artificial, como Claude, conozca tu sitio y tu marca. Te redacta los
+    textos y te dice paso a paso dónde pegarlos en este panel.
+  </p>
+
+  <section class="p-seccion p-tarjeta" aria-labelledby="t-descargar">
+    <h2 class="p-seccion__titulo" id="t-descargar">Descarga el archivo</h2>
+    <p>Es un ZIP. No lo abras ni lo descomprimas: se sube tal como está.</p>
+    <p class="accion">
+      <a class="p-boton p-boton--acento" href="/admin/asistente/descargar" download>Descargar mi asistente</a>
+    </p>
+  </section>
+
+  <section class="p-seccion" aria-labelledby="t-instalar">
+    <h2 class="p-seccion__titulo" id="t-instalar">Instálalo en Claude</h2>
+    <ol>
+      <li>Entra a <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> con tu cuenta. Sirve la gratuita.</li>
+      <li>En <b>Settings → Capabilities</b>, activa <b>Code execution and file creation</b>.</li>
+      <li>
+        Abre <a href="https://claude.ai/plugins" target="_blank" rel="noopener">Plugins</a> y elige <b>Add → Upload plugin</b>.
+        Si en tu menú dice <b>Customize</b>, entra a <b>Skills</b> y elige <b>+ → Create skill → Upload a skill</b>.
+      </li>
+      <li>Sube el ZIP y revisa que quede activado.</li>
+    </ol>
+    <p class="nota">
+      Los nombres pueden salir en español o cambiar un poco. Si usas otra inteligencia artificial, descomprime el ZIP,
+      adjunta los archivos a la conversación y pídele que siga las instrucciones de SKILL.md.
+    </p>
+  </section>
+
+  <section class="p-seccion" aria-labelledby="t-usar">
+    <h2 class="p-seccion__titulo" id="t-usar">Pídele lo que necesitas</h2>
+    <ul>
+      <li>«Agrega mi último post de LinkedIn a escritos.»</li>
+      <li>«Sube el evento de la próxima semana.»</li>
+      <li>«Ayúdame a cambiar la foto de la portada.»</li>
+    </ul>
+    <p class="nota">
+      Tú revisas y publicas desde <a href="/admin/contenido">Textos e imágenes</a>. Nunca le des la clave del panel: no la necesita.
+    </p>
+  </section>
+</Panel>
+
+<style>
+  .accion {
+    margin-top: 1rem;
+  }
+
+  ol,
+  ul {
+    max-width: 65ch;
+    padding-left: 1.25rem;
+    line-height: 1.6;
+  }
+
+  li + li {
+    margin-top: 0.5rem;
+  }
+
+  .nota {
+    max-width: 65ch;
+    margin-top: 1rem;
+    color: var(--p-tinta-2);
+    font-size: var(--p-t-peq);
+    line-height: 1.6;
+  }
+</style>
